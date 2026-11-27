@@ -1,0 +1,10 @@
+audit_item,value
+Total records,294
+Unique district names,40
+Years covered,10
+Duplicate district-year rows,0
+Records with at least one missing value,257
+Reported zero values,106
+All large changes flagged,87
+Large changes in consecutive years,80
+Large changes across reporting gaps,7

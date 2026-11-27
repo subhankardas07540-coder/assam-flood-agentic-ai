@@ -1,0 +1,4 @@
+year,event_name,start_date,end_date,districts_affected,villages_affected,population_affected,human_lives_lost,deaths_note,population_affected_lakh,crop_area_affected_thousand_ha,source_file,source_page,data_level
+2019,First wave,2019-05-03,2019-06-11,6,89,59896,0,Nil reported,0.59896,,assam_flood_memorandum_2019.pdf,9,event_summary
+2019,Second wave,2019-06-16,2019-09-02,32,6322,7298899,99,"Floods, landslides and flash floods combined",72.98899,,assam_flood_memorandum_2019.pdf,9,event_summary
+2019,Third wave,2019-09-13,,4,165,58022,2,Source says 'till date'; end date unknown,0.58022,,assam_flood_memorandum_2019.pdf,9,event_summary

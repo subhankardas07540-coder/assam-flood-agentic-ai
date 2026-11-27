@@ -1,0 +1,4 @@
+year,event_name,start_date,end_date,districts_affected,villages_affected,population_affected_lakh,human_lives_lost,source_file,source_page,data_level
+2016,First wave,2016-04-22,2016-05-05,7,363,1.38,8,assam_flood_memorandum_2016.pdf,4,event_summary
+2016,Second wave,2016-05-18,2016-05-29,3,225,1.41,0,assam_flood_memorandum_2016.pdf,4,event_summary
+2016,Third wave,2016-06-15,2016-08-05,25,4072,37.65,36,assam_flood_memorandum_2016.pdf,4,event_summary

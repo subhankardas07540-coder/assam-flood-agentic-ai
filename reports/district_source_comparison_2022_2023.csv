@@ -1,0 +1,11 @@
+year,district,villages_affected_source,population_affected_source,source_page,review_status,review_date,source_type,villages_affected_current,population_affected_current,_merge,villages_affected_status,population_affected_status
+2022,Cachar,826,1434750,18,user_visually_checked_not_independently_verified,2026-10-30,original_memorandum_page_image,826.0,1434750.0,both,MATCH,MATCH
+2022,Charaideo,43,8806,18,user_visually_checked_not_independently_verified,2026-10-30,original_memorandum_page_image,43.0,8806.0,both,MATCH,MATCH
+2022,Goalpara,465,284368,18,user_visually_checked_not_independently_verified,2026-10-30,original_memorandum_page_image,465.0,284368.0,both,MATCH,MATCH
+2022,Hojai,133,154480,18,user_visually_checked_not_independently_verified,2026-10-30,original_memorandum_page_image,133.0,154480.0,both,MATCH,MATCH
+2022,Kamrup,591,897119,18,user_visually_checked_not_independently_verified,2026-10-30,original_memorandum_page_image,591.0,897119.0,both,MATCH,MATCH
+2022,Kamrup (M),86,47532,18,user_visually_checked_not_independently_verified,2026-10-30,original_memorandum_page_image,86.0,47532.0,both,MATCH,MATCH
+2022,Karimganj,729,308581,18,user_visually_checked_not_independently_verified,2026-10-30,original_memorandum_page_image,729.0,308581.0,both,MATCH,MATCH
+2023,Cachar,2,565,16,user_visually_checked_not_independently_verified,2026-10-30,original_memorandum_page_image,2.0,565.0,both,MATCH,MATCH
+2023,Charaideo,16,742,16,user_visually_checked_not_independently_verified,2026-10-30,original_memorandum_page_image,16.0,742.0,both,MATCH,MATCH
+2023,Hojai,27,0,16,user_visually_checked_not_independently_verified,2026-10-30,original_memorandum_page_image,27.0,0.0,both,MATCH,MATCH

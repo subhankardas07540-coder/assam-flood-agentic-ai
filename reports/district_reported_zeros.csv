@@ -1,0 +1,107 @@
+year,district,value,metric
+2022,Karbi Anglong,0.0,population_affected
+2023,Bongaigaon,0.0,population_affected
+2023,Hojai,0.0,population_affected
+2025,Bongaigaon,0.0,population_affected
+2025,Dima-Hasao,0.0,population_affected
+2025,Kamrup (M),0.0,population_affected
+2025,Majuli,0.0,population_affected
+2020,Cachar,0.0,flood_deaths
+2020,Hailakandi,0.0,flood_deaths
+2020,Karimganj,0.0,flood_deaths
+2021,Kamrup Metropolitan,0.0,flood_deaths
+2024,Kamrup (M),0.0,flood_deaths
+2025,Dima-Hasao,0.0,flood_deaths
+2021,Karimganj,0.0,flood_deaths
+2024,Bajali,0.0,urban_flood_deaths
+2024,Barpeta,0.0,urban_flood_deaths
+2024,Biswanath,0.0,urban_flood_deaths
+2024,Cachar,0.0,urban_flood_deaths
+2024,Charaideo,0.0,urban_flood_deaths
+2024,Darrang,0.0,urban_flood_deaths
+2024,Dhemaji,0.0,urban_flood_deaths
+2024,Dhubri,0.0,urban_flood_deaths
+2024,Dibrugarh,0.0,urban_flood_deaths
+2024,Goalpara,0.0,urban_flood_deaths
+2024,Golaghat,0.0,urban_flood_deaths
+2024,Hailakandi,0.0,urban_flood_deaths
+2024,Jorhat,0.0,urban_flood_deaths
+2024,Karbi Anglong West,0.0,urban_flood_deaths
+2024,Karimganj,0.0,urban_flood_deaths
+2024,Morigaon,0.0,urban_flood_deaths
+2024,Nagaon,0.0,urban_flood_deaths
+2024,Nalbari,0.0,urban_flood_deaths
+2024,Sivasagar,0.0,urban_flood_deaths
+2024,Sonitpur,0.0,urban_flood_deaths
+2024,South Salmara,0.0,urban_flood_deaths
+2024,Tinsukia,0.0,urban_flood_deaths
+2024,Udalguri,0.0,urban_flood_deaths
+2025,Cachar,0.0,urban_flood_deaths
+2025,Dima-Hasao,0.0,urban_flood_deaths
+2025,Golaghat,0.0,urban_flood_deaths
+2025,Hailakandi,0.0,urban_flood_deaths
+2025,Hojai,0.0,urban_flood_deaths
+2025,Kamrup,0.0,urban_flood_deaths
+2025,Lakhimpur,0.0,urban_flood_deaths
+2025,Morigaon,0.0,urban_flood_deaths
+2025,Nagaon,0.0,urban_flood_deaths
+2025,Sonitpur,0.0,urban_flood_deaths
+2025,Sribhumi,0.0,urban_flood_deaths
+2025,Tinsukia,0.0,urban_flood_deaths
+2020,Baksa,0.0,landslide_deaths
+2020,Barpeta,0.0,landslide_deaths
+2020,Biswanath,0.0,landslide_deaths
+2020,Bongaigaon,0.0,landslide_deaths
+2020,Darrang,0.0,landslide_deaths
+2020,Dhemaji,0.0,landslide_deaths
+2020,Dhubri,0.0,landslide_deaths
+2020,Dibrugarh,0.0,landslide_deaths
+2020,Golaghat,0.0,landslide_deaths
+2020,Hojai,0.0,landslide_deaths
+2020,Kamrup,0.0,landslide_deaths
+2020,Kokrajhar,0.0,landslide_deaths
+2020,Lakhimpur,0.0,landslide_deaths
+2020,Nagaon,0.0,landslide_deaths
+2020,Nalbari,0.0,landslide_deaths
+2020,Sivasagar,0.0,landslide_deaths
+2020,Sonitpur,0.0,landslide_deaths
+2020,South Salmara,0.0,landslide_deaths
+2020,Tinsukia,0.0,landslide_deaths
+2020,Udalguri,0.0,landslide_deaths
+2020,West Karbi Anglong,0.0,landslide_deaths
+2021,Barpeta,0.0,landslide_deaths
+2021,Goalpara,0.0,landslide_deaths
+2021,Kamrup,0.0,landslide_deaths
+2021,Morigaon,0.0,landslide_deaths
+2024,Bajali,0.0,landslide_deaths
+2024,Barpeta,0.0,landslide_deaths
+2024,Biswanath,0.0,landslide_deaths
+2024,Charaideo,0.0,landslide_deaths
+2024,Darrang,0.0,landslide_deaths
+2024,Dhemaji,0.0,landslide_deaths
+2024,Dhubri,0.0,landslide_deaths
+2024,Dibrugarh,0.0,landslide_deaths
+2024,Goalpara,0.0,landslide_deaths
+2024,Golaghat,0.0,landslide_deaths
+2024,Hailakandi,0.0,landslide_deaths
+2024,Jorhat,0.0,landslide_deaths
+2024,Karbi Anglong West,0.0,landslide_deaths
+2024,Morigaon,0.0,landslide_deaths
+2024,Nagaon,0.0,landslide_deaths
+2024,Nalbari,0.0,landslide_deaths
+2024,Sivasagar,0.0,landslide_deaths
+2024,Sonitpur,0.0,landslide_deaths
+2024,South Salmara,0.0,landslide_deaths
+2024,Tinsukia,0.0,landslide_deaths
+2024,Udalguri,0.0,landslide_deaths
+2025,Cachar,0.0,landslide_deaths
+2025,Golaghat,0.0,landslide_deaths
+2025,Hailakandi,0.0,landslide_deaths
+2025,Hojai,0.0,landslide_deaths
+2025,Kamrup,0.0,landslide_deaths
+2025,Lakhimpur,0.0,landslide_deaths
+2025,Morigaon,0.0,landslide_deaths
+2025,Nagaon,0.0,landslide_deaths
+2025,Sonitpur,0.0,landslide_deaths
+2025,Sribhumi,0.0,landslide_deaths
+2025,Tinsukia,0.0,landslide_deaths

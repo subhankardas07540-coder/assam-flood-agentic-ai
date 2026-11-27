@@ -1,0 +1,128 @@
+{
+    "dataset": "D:\\assam-flood-agentic-ai\\data\\processed\\historical_flood_events_2015_2025_cleaned.csv",
+    "records": 36,
+    "features": [
+        "year",
+        "districts_affected",
+        "deaths"
+    ],
+    "target": "impact_category",
+    "target_thresholds": {
+        "low": "villages_affected <= 657.5",
+        "moderate": "657.5 < villages_affected <= 3736.5",
+        "high": "villages_affected > 3736.5"
+    },
+    "cross_validation": "Leave-One-Out",
+    "class_counts": {
+        "Low recorded impact": 18,
+        "Moderate recorded impact": 9,
+        "High recorded impact": 9
+    },
+    "results": [
+        {
+            "Model": "QDA",
+            "Accuracy": 0.9444444444444444,
+            "Balanced Accuracy": 0.9444444444444443,
+            "Macro Precision": 0.9393939393939394,
+            "Macro Recall": 0.9444444444444443,
+            "Macro F1": 0.9375350140056021
+        },
+        {
+            "Model": "LDA",
+            "Accuracy": 0.9166666666666666,
+            "Balanced Accuracy": 0.8888888888888888,
+            "Macro Precision": 0.9157894736842106,
+            "Macro Recall": 0.8888888888888888,
+            "Macro F1": 0.8966927453769559
+        },
+        {
+            "Model": "Linear SVM",
+            "Accuracy": 0.9166666666666666,
+            "Balanced Accuracy": 0.8888888888888888,
+            "Macro Precision": 0.9249999999999999,
+            "Macro Recall": 0.8888888888888888,
+            "Macro F1": 0.9040247678018577
+        },
+        {
+            "Model": "Decision Tree",
+            "Accuracy": 0.8888888888888888,
+            "Balanced Accuracy": 0.8518518518518517,
+            "Macro Precision": 0.882010582010582,
+            "Macro Recall": 0.8518518518518517,
+            "Macro F1": 0.8620857699805068
+        },
+        {
+            "Model": "Extra Trees",
+            "Accuracy": 0.8888888888888888,
+            "Balanced Accuracy": 0.8703703703703703,
+            "Macro Precision": 0.9023809523809524,
+            "Macro Recall": 0.8703703703703703,
+            "Macro F1": 0.8815789473684211
+        },
+        {
+            "Model": "Gaussian Naive Bayes",
+            "Accuracy": 0.8888888888888888,
+            "Balanced Accuracy": 0.8888888888888888,
+            "Macro Precision": 0.8894830659536542,
+            "Macro Recall": 0.8888888888888888,
+            "Macro F1": 0.8851540616246499
+        },
+        {
+            "Model": "Gradient Boosting",
+            "Accuracy": 0.8888888888888888,
+            "Balanced Accuracy": 0.8518518518518517,
+            "Macro Precision": 0.882010582010582,
+            "Macro Recall": 0.8518518518518517,
+            "Macro F1": 0.8620857699805068
+        },
+        {
+            "Model": "Random Forest",
+            "Accuracy": 0.8611111111111112,
+            "Balanced Accuracy": 0.8148148148148149,
+            "Macro Precision": 0.8597883597883597,
+            "Macro Recall": 0.8148148148148149,
+            "Macro F1": 0.8262108262108262
+        },
+        {
+            "Model": "RBF SVM",
+            "Accuracy": 0.8611111111111112,
+            "Balanced Accuracy": 0.8148148148148148,
+            "Macro Precision": 0.8690476190476191,
+            "Macro Recall": 0.8148148148148148,
+            "Macro F1": 0.8346530920060332
+        },
+        {
+            "Model": "Logistic Regression",
+            "Accuracy": 0.8611111111111112,
+            "Balanced Accuracy": 0.8148148148148149,
+            "Macro Precision": 0.8597883597883597,
+            "Macro Recall": 0.8148148148148149,
+            "Macro F1": 0.8262108262108262
+        },
+        {
+            "Model": "KNN",
+            "Accuracy": 0.8611111111111112,
+            "Balanced Accuracy": 0.8148148148148148,
+            "Macro Precision": 0.8416666666666667,
+            "Macro Recall": 0.8148148148148148,
+            "Macro F1": 0.825593395252838
+        },
+        {
+            "Model": "MLP Neural Network",
+            "Accuracy": 0.8611111111111112,
+            "Balanced Accuracy": 0.8333333333333334,
+            "Macro Precision": 0.844541910331384,
+            "Macro Recall": 0.8333333333333334,
+            "Macro F1": 0.8378967202496614
+        },
+        {
+            "Model": "Majority Baseline",
+            "Accuracy": 0.5,
+            "Balanced Accuracy": 0.3333333333333333,
+            "Macro Precision": 0.16666666666666666,
+            "Macro Recall": 0.3333333333333333,
+            "Macro F1": 0.2222222222222222
+        }
+    ],
+    "warning": "Retrospective historical impact classification only. Features include post-event information. This is not a future flood prediction model."
+}

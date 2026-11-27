@@ -1,0 +1,295 @@
+year,district,villages_affected,population_affected,flood_deaths,urban_flood_deaths,landslide_deaths,data_status
+2015,Baksa,,50122.0,1.0,,,transcribed_from_official_table
+2015,Barpeta,,262985.0,1.0,,,transcribed_from_official_table
+2015,Bongaigaon,,401658.0,1.0,,,transcribed_from_official_table
+2015,Cachar,,5458.0,1.0,,,transcribed_from_official_table
+2015,Chirang,,23226.0,1.0,,,transcribed_from_official_table
+2015,Darrang,,229846.0,2.0,,,transcribed_from_official_table
+2015,Dhemaji,,360698.0,2.0,,,transcribed_from_official_table
+2015,Dhubri,,704522.0,12.0,,,transcribed_from_official_table
+2015,Dibrugarh,,146535.0,5.0,,,transcribed_from_official_table
+2015,Goalpara,,127306.0,6.0,,,transcribed_from_official_table
+2015,Golaghat,,65909.0,,,,transcribed_from_official_table
+2015,Hailakandi,,,,,,transcribed_from_official_table
+2015,Jorhat,,94117.0,,,,transcribed_from_official_table
+2015,Kamrup,,36655.0,,,,transcribed_from_official_table
+2015,Kamrup (M),,42395.0,,,,transcribed_from_official_table
+2015,Karbi Anglong,,,1.0,,,transcribed_from_official_table
+2015,Karimganj,,18800.0,,,,transcribed_from_official_table
+2015,Kokrajhar,,164831.0,7.0,,,transcribed_from_official_table
+2015,Lakhimpur,,135158.0,3.0,,,transcribed_from_official_table
+2015,Morigaon,,285754.0,13.0,,,transcribed_from_official_table
+2015,Nagaon,,107067.0,1.0,,,transcribed_from_official_table
+2015,Nalbari,,135749.0,2.0,,,transcribed_from_official_table
+2015,Sivasagar,,26374.0,1.0,,,transcribed_from_official_table
+2015,Sonitpur,,156309.0,3.0,,,transcribed_from_official_table
+2015,Tinsukia,,84799.0,3.0,,,transcribed_from_official_table
+2015,Udalguri,,635.0,,,,transcribed_from_official_table
+2017,Baksa,,,1.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Barpeta,,,2.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Biswanath,,,5.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Bongaigaon,,,8.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Darrang,,,4.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Dhemaji,,,10.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Dhubri,,,14.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Dibrugarh,,,2.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Dima-Hasao,,,1.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Goalpara,,,3.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Golaghat,,,8.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Hojai,,,4.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Jorhat,,,5.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Kamrup,,,2.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Kamrup (M),,,8.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Karimganj,,,2.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Kokrajhar,,,10.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Lakhimpur,,,12.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Majuli,,,1.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Morigaon,,,29.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Nagaon,,,9.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Nalbari,,,2.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Sivasagar,,,4.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Sonitpur,,,4.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,South Salmara,,,8.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2017,Udalguri,,,2.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2018,Barpeta,71.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Biswanath,26.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Cachar,188.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Charaideo,55.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Chirang,12.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Darrang,23.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Dhemaji,303.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Dibrugarh,14.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Golaghat,123.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Hailakandi,235.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Hojai,89.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Jorhat,13.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Karbi Anglong East,50.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Karbi Anglong West,9.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Karimganj,314.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Kokrajhar,13.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Lakhimpur,63.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Majuli,75.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Nagaon,54.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Nalbari,16.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Sivasagar,76.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Sonitpur,1.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Tinsukia,2.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Udalguri,25.0,,,,,OCR extracted; village total reconciled; review source table
+2019,Baksa,55.0,20075.0,,,,OCR extracted; review required; not final snapshot
+2019,Barpeta,832.0,1684950.0,,,,OCR extracted; review required; not final snapshot
+2019,Biswanath,149.0,89756.0,,,,OCR extracted; review required; not final snapshot
+2019,Bongaigaon,216.0,403697.0,,,,OCR extracted; review required; not final snapshot
+2019,Cachar,53.0,18773.0,,,,OCR extracted; review required; not final snapshot
+2019,Charaideo,29.0,7694.0,,,,OCR extracted; review required; not final snapshot
+2019,Chirang,102.0,42604.0,,,,OCR extracted; review required; not final snapshot
+2019,Darrang,248.0,251129.0,,,,OCR extracted; review required; not final snapshot
+2019,Dhemaji,,160545.0,,,,OCR extracted; review required; not final snapshot
+2019,Dhubri,,1239056.0,,,,OCR extracted; review required; not final snapshot
+2019,Dibrugarh,119.0,65713.0,,,,OCR extracted; review required; not final snapshot
+2019,Goalpara,268.0,338164.0,,,,OCR extracted; review required; not final snapshot
+2019,Golaghat,154.0,132426.0,,,,OCR extracted; review required; not final snapshot
+2019,Hojai,71.0,9401.0,,,,OCR extracted; review required; not final snapshot
+2019,Jorhat,86.0,65912.0,,,,OCR extracted; review required; not final snapshot
+2019,Kamrup,311.0,194475.0,,,,OCR extracted; review required; not final snapshot
+2019,Kamrup (M),77.0,71494.0,,,,OCR extracted; review required; not final snapshot
+2019,Karbi Anglong,2.0,1072.0,,,,OCR extracted; review required; not final snapshot
+2019,Kokrajhar,597.0,364842.0,,,,OCR extracted; review required; not final snapshot
+2019,Lakhimpur,220.0,119582.0,,,,OCR extracted; review required; not final snapshot
+2019,Majuli,91.0,78567.0,,,,OCR extracted; review required; not final snapshot
+2019,Morigaon,435.0,761225.0,,,,OCR extracted; review required; not final snapshot
+2019,Nalbari,176.0,233607.0,,,,OCR extracted; review required; not final snapshot
+2019,Sivasagar,37.0,37184.0,,,,OCR extracted; review required; not final snapshot
+2019,Sonitpur,102.0,129226.0,,,,OCR extracted; review required; not final snapshot
+2019,South Salmara,143.0,554974.0,,,,OCR extracted; review required; not final snapshot
+2019,Tinsukia,63.0,38001.0,,,,OCR extracted; review required; not final snapshot
+2019,Udalguri,,6920.0,,,,OCR extracted; review required; not final snapshot
+2019,West Karbi Anglong,22.0,10158.0,,,,OCR extracted; review required; not final snapshot
+2020,Baksa,37.0,39498.0,1.0,,0.0,Partial OCR transcription; review required
+2020,Barpeta,739.0,1172433.0,21.0,,0.0,Partial OCR transcription; review required
+2020,Biswanath,138.0,99164.0,3.0,,0.0,Partial OCR transcription; review required
+2020,Bongaigaon,148.0,232875.0,4.0,,0.0,Partial OCR transcription; review required
+2020,Cachar,14.0,917.0,0.0,,8.0,OCR column alignment uncertain
+2020,Charaideo,5.0,632.0,,,,OCR column alignment uncertain
+2020,Chirang,,39000.0,,,,Partial OCR transcription; review required
+2020,Darrang,214.0,204072.0,1.0,,0.0,Partial OCR transcription; review required
+2020,Dhemaji,145.0,145628.0,4.0,,0.0,Partial OCR transcription; review required
+2020,Dhubri,622.0,892909.0,5.0,,0.0,Partial OCR transcription; review required
+2020,Dibrugarh,208.0,73259.0,7.0,,0.0,Verified against page 20 OCR
+2020,Goalpara,290.0,470498.0,,,,Partial OCR transcription; review required
+2020,Golaghat,107.0,124843.0,6.0,,0.0,OCR transcription; review required
+2020,Hailakandi,,,0.0,,8.0,Status not specified
+2020,Hojai,102.0,94445.0,1.0,,0.0,OCR transcription; review required
+2020,Jorhat,74.0,58324.0,,,,OCR extracted; review required
+2020,Kamrup,296.0,202343.0,3.0,,0.0,OCR transcription; review required
+2020,Kamrup (M),48.0,123868.0,1.0,,4.0,OCR transcription; review required
+2020,Karbi Anglong,4.0,2134.0,,,,OCR extracted; review required
+2020,Karimganj,,,0.0,,6.0,Status not specified
+2020,Kokrajhar,154.0,51966.0,7.0,,0.0,Partial OCR transcription; review required
+2020,Lakhimpur,266.0,181353.0,6.0,,0.0,Partial OCR transcription; review required
+2020,Majuli,91.0,63279.0,,,,OCR extracted; review required
+2020,Morigaon,398.0,433535.0,,,,OCR transcription; review required
+2020,Nagaon,243.0,298794.0,13.0,,0.0,OCR transcription; review required
+2020,Nalbari,186.0,193903.0,2.0,,0.0,Partial OCR transcription; review required
+2020,Sivasagar,137.0,94243.0,5.0,,0.0,OCR extracted; review required
+2020,Sonitpur,101.0,134224.0,1.0,,0.0,Partial OCR transcription; review required
+2020,South Salmara,,249423.0,1.0,,0.0,Partial OCR transcription; review required
+2020,Tinsukia,160.0,91007.0,3.0,,0.0,OCR extracted; review required
+2020,Udalguri,43.0,7912.0,1.0,,0.0,Partial OCR transcription; review required
+2020,West Karbi Anglong,46.0,12649.0,1.0,,0.0,OCR transcription; review required
+2021,Baksa,2.0,144.0,,,,needs_review
+2021,Barpeta,214.0,32125.0,1.0,,0.0,transcribed_from_official_table
+2021,Biswanath,101.0,27540.0,,,,needs_review
+2021,Bongaigaon,229.0,64226.0,,,,ocr_extracted_unverified
+2021,Cachar,46.0,,,,,needs_review
+2021,Charaideo,42.0,4986.0,,,,ocr_extracted_unverified
+2021,Chirang,63.0,,,,,needs_review
+2021,Darrang,130.0,109651.0,,,,ocr_extracted_unverified
+2021,Dhemaji,143.0,59066.0,,,,needs_review
+2021,Dhubri,35.0,3542.0,,,,needs_review
+2021,Dibrugarh,28.0,,,,,needs_review
+2021,Goalpara,154.0,412.0,1.0,,0.0,transcribed_from_official_table
+2021,Golaghat,95.0,96346.0,,,,ocr_extracted_unverified
+2021,Hojai,9.0,3535.0,,,,ocr_extracted_unverified
+2021,Jorhat,57.0,18348.0,,,,ocr_extracted_unverified
+2021,Kamrup,164.0,4017.0,1.0,,0.0,transcribed_from_official_table
+2021,Kamrup Metropolitan,16.0,15692.0,0.0,,4.0,transcribed_from_official_table
+2021,Kokrajhar,9.0,,,,,needs_review
+2021,Lakhimpur,237.0,140985.0,,,,ocr_extracted_unverified
+2021,Majuli,94.0,65503.0,,,,ocr_extracted_unverified
+2021,Morigaon,288.0,59393.0,5.0,,0.0,transcribed_from_official_table
+2021,Nagaon,41.0,,,,,needs_review
+2021,Nalbari,64.0,,,,,needs_review
+2021,Sivasagar,75.0,,,,,needs_review
+2021,Sonitpur,56.0,76144.0,,,,ocr_extracted_unverified
+2021,South Salmara-Mankachar,41.0,,,,,needs_review
+2021,Tinsukia,8.0,,,,,needs_review
+2021,West Karbi Anglong,1.0,136.0,,,,ocr_extracted_unverified
+2022,Bajali,173.0,356000.0,,,,Status not specified
+2022,Baksa,161.0,76625.0,,,,Status not specified
+2022,Barpeta,660.0,1213060.0,,,,Status not specified
+2022,Biswanath,224.0,77063.0,,,,Status not specified
+2022,Bongaigaon,351.0,339481.0,,,,Status not specified
+2022,Cachar,826.0,1434750.0,,,,Status not specified
+2022,Charaideo,43.0,8806.0,,,,Status not specified
+2022,Chirang,115.0,20641.0,,,,Status not specified
+2022,Darrang,498.0,557901.0,,,,Status not specified
+2022,Dhemaji,308.0,115938.0,,,,Status not specified
+2022,Dhubri,891.0,605805.0,,,,Status not specified
+2022,Dibrugarh,130.0,26450.0,,,,Status not specified
+2022,Dima-Hasao,329.0,4804.0,,,,Status not specified
+2022,Goalpara,465.0,284368.0,,,,Status not specified
+2022,Golaghat,56.0,27952.0,,,,Status not specified
+2022,Hailakandi,186.0,256019.0,,,,Status not specified
+2022,Hojai,133.0,154480.0,,,,Status not specified
+2022,Jorhat,42.0,433.0,,,,Status not specified
+2022,Kamrup,591.0,897119.0,,,,Status not specified
+2022,Kamrup (M),86.0,47532.0,,,,Status not specified
+2022,Karbi Anglong,2.0,0.0,,,,Status not specified
+2022,Karbi Anglong West,37.0,43432.0,,,,Status not specified
+2022,Karimganj,729.0,308581.0,,,,Status not specified
+2022,Kokrajhar,442.0,97442.0,,,,Status not specified
+2022,Lakhimpur,379.0,181029.0,,,,Status not specified
+2022,Majuli,93.0,17403.0,,,,Status not specified
+2022,Morigaon,420.0,196821.0,,,,Status not specified
+2022,Nagaon,381.0,567942.0,,,,Status not specified
+2022,Nalbari,425.0,499090.0,,,,Status not specified
+2022,Sivasagar,51.0,12825.0,,,,Status not specified
+2022,Sonitpur,272.0,96167.0,,,,Status not specified
+2022,South Salmara,94.0,178954.0,,,,Status not specified
+2022,Tamulpur,117.0,39355.0,,,,Status not specified
+2022,Tinsukia,73.0,26297.0,,,,Status not specified
+2022,Udalguri,323.0,80121.0,,,,Status not specified
+2023,Bajali,208.0,285575.0,,,,Status not specified
+2023,Baksa,87.0,27395.0,,,,Status not specified
+2023,Barpeta,199.0,177081.0,,,,Status not specified
+2023,Biswanath,162.0,43389.0,,,,Status not specified
+2023,Bongaigaon,276.0,0.0,,,,Status not specified
+2023,Cachar,2.0,565.0,,,,Status not specified
+2023,Charaideo,16.0,742.0,,,,Status not specified
+2023,Chirang,174.0,16684.0,,,,Status not specified
+2023,Darrang,261.0,89421.0,,,,Status not specified
+2023,Dhemaji,270.0,93411.0,,,,Status not specified
+2023,Dhubri,358.0,4960.0,,,,Status not specified
+2023,Dibrugarh,159.0,18477.0,,,,Status not specified
+2023,Goalpara,172.0,9200.0,,,,Status not specified
+2023,Golaghat,104.0,60859.0,,,,Status not specified
+2023,Hojai,27.0,0.0,,,,Status not specified
+2023,Jorhat,65.0,8549.0,,,,Status not specified
+2023,Kamrup,365.0,236.0,,,,Status not specified
+2023,Kamrup (M),33.0,3119.0,,,,Status not specified
+2023,Karimganj,2.0,214.0,,,,Status not specified
+2023,Kokrajhar,384.0,8749.0,,,,Status not specified
+2023,Lakhimpur,250.0,124283.0,,,,Status not specified
+2023,Majuli,92.0,65381.0,,,,Status not specified
+2023,Morigaon,143.0,44181.0,,,,Status not specified
+2023,Nagaon,62.0,10943.0,,,,Status not specified
+2023,Nalbari,308.0,155608.0,,,,Status not specified
+2023,Sivasagar,227.0,48969.0,,,,Status not specified
+2023,Sonitpur,163.0,21912.0,,,,Status not specified
+2023,Tamulpur,108.0,22647.0,,,,Status not specified
+2023,Tinsukia,5.0,3273.0,,,,Status not specified
+2023,Udalguri,34.0,1331.0,,,,Status not specified
+2024,Bajali,87.0,11903.0,1.0,0.0,0.0,Status not specified
+2024,Baksa,19.0,4525.0,,,,Status not specified
+2024,Barpeta,303.0,170093.0,2.0,0.0,0.0,Status not specified
+2024,Biswanath,153.0,81929.0,1.0,0.0,0.0,Status not specified
+2024,Bongaigaon,384.0,46837.0,,,,Status not specified
+2024,Cachar,311.0,241576.0,22.0,0.0,2.0,Status not specified
+2024,Charaideo,115.0,69390.0,8.0,0.0,0.0,Status not specified
+2024,Chirang,17.0,2097.0,,,,Status not specified
+2024,Darrang,226.0,267332.0,1.0,0.0,0.0,Status not specified
+2024,Dhemaji,343.0,120391.0,9.0,0.0,0.0,Status not specified
+2024,Dhubri,753.0,953532.0,7.0,0.0,0.0,Status not specified
+2024,Dibrugarh,364.0,69562.0,4.0,0.0,0.0,Status not specified
+2024,Dima-Hasao,32.0,887.0,,,,Status not specified
+2024,Goalpara,485.0,108956.0,8.0,0.0,0.0,Status not specified
+2024,Golaghat,226.0,121106.0,9.0,0.0,0.0,Status not specified
+2024,Hailakandi,127.0,38271.0,4.0,0.0,0.0,Status not specified
+2024,Hojai,99.0,126813.0,,,,Status not specified
+2024,Jorhat,93.0,48159.0,1.0,0.0,0.0,Status not specified
+2024,Kamrup,608.0,19230.0,,,,Status not specified
+2024,Kamrup (M),62.0,58920.0,0.0,2.0,3.0,Status not specified
+2024,Karbi Anglong,39.0,4714.0,,,,Status not specified
+2024,Karbi Anglong West,26.0,8856.0,1.0,0.0,0.0,Status not specified
+2024,Karimganj,455.0,262330.0,4.0,0.0,6.0,Status not specified
+2024,Kokrajhar,147.0,32629.0,,,,Status not specified
+2024,Lakhimpur,379.0,175031.0,,,,Status not specified
+2024,Majuli,108.0,95086.0,,,,Status not specified
+2024,Morigaon,305.0,156708.0,2.0,0.0,0.0,Status not specified
+2024,Nagaon,332.0,447865.0,5.0,0.0,0.0,Status not specified
+2024,Nalbari,283.0,112766.0,2.0,0.0,0.0,Status not specified
+2024,Sivasagar,251.0,152857.0,4.0,0.0,0.0,Status not specified
+2024,Sonitpur,118.0,81379.0,4.0,0.0,0.0,Status not specified
+2024,South Salmara,133.0,102821.0,2.0,0.0,0.0,Status not specified
+2024,Tamulpur,122.0,23481.0,,,,Status not specified
+2024,Tinsukia,201.0,75355.0,5.0,0.0,0.0,Status not specified
+2024,Udalguri,88.0,2224.0,2.0,0.0,0.0,Status not specified
+2025,Barpeta,1.0,121.0,,,,Status not specified
+2025,Biswanath,152.0,24995.0,,,,Status not specified
+2025,Bongaigaon,25.0,0.0,,,,Status not specified
+2025,Cachar,297.0,171610.0,4.0,0.0,0.0,Status not specified
+2025,Charaideo,51.0,1572.0,,,,Status not specified
+2025,Darrang,117.0,640.0,,,,Status not specified
+2025,Dhemaji,98.0,29717.0,,,,Status not specified
+2025,Dibrugarh,197.0,24432.0,,,,Status not specified
+2025,Dima-Hasao,17.0,0.0,0.0,0.0,2.0,Status not specified
+2025,Goalpara,92.0,1275.0,,,,Status not specified
+2025,Golaghat,249.0,52643.0,6.0,0.0,0.0,Status not specified
+2025,Hailakandi,221.0,219009.0,2.0,0.0,0.0,Status not specified
+2025,Hojai,79.0,17851.0,1.0,0.0,0.0,Status not specified
+2025,Jorhat,70.0,3143.0,,,,Status not specified
+2025,Kamrup,165.0,320.0,3.0,0.0,0.0,Status not specified
+2025,Kamrup (M),20.0,0.0,1.0,1.0,7.0,Status not specified
+2025,Karbi Anglong,54.0,18654.0,,,,Status not specified
+2025,Karbi Anglong West,17.0,3327.0,,,,Status not specified
+2025,Kokrajhar,22.0,2207.0,,,,Status not specified
+2025,Lakhimpur,221.0,63046.0,1.0,0.0,0.0,Status not specified
+2025,Majuli,45.0,0.0,,,,Status not specified
+2025,Morigaon,121.0,3011.0,1.0,0.0,0.0,Status not specified
+2025,Nagaon,238.0,105126.0,1.0,0.0,0.0,Status not specified
+2025,Sivasagar,151.0,12676.0,,,,Status not specified
+2025,Sonitpur,96.0,47530.0,1.0,0.0,0.0,Status not specified
+2025,South Salmara,3.0,,,,,Status not specified
+2025,Sribhumi,389.0,295502.0,4.0,0.0,0.0,Status not specified
+2025,Tinsukia,47.0,20624.0,1.0,0.0,0.0,Status not specified
+2021,Karimganj,,,0.0,,1.0,transcribed_from_official_table

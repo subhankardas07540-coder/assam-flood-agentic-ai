@@ -1,0 +1,4 @@
+year,event_name,start_date,end_date,districts_affected,revenue_circles_affected,villages_affected,population_affected,deaths,urban_flood_deaths,landslide_deaths,source_file,source_page,data_level
+2025,First wave,2025-05-31,2025-07-22,26,94,2630,1041123,24,0,,assam_flood_memorandum_2025.pdf,13,event_summary
+2025,Second wave,2025-08-07,2025-09-05,11,30,412,45930,0,1,,assam_flood_memorandum_2025.pdf,13,event_summary
+2025,Third wave,2025-09-12,2025-10-13,11,28,468,108232,2,0,,assam_flood_memorandum_2025.pdf,13,event_summary

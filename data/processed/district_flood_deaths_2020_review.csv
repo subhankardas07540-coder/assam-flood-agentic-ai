@@ -1,0 +1,28 @@
+year,district,flood_deaths,landslide_deaths,source_page,data_status,statewide_flood_deaths_official,statewide_landslide_deaths_official
+2020,Dhemaji,4.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Lakhimpur,6.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Biswanath,3.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Sonitpur,1.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Udalguri,1.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Darrang,1.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Baksa,1.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Kokrajhar,7.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Goalpara,,,20,Needs source-table verification; do not use as confirmed district data,124,26
+2020,Dhubri,5.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,South Salmara,1.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Hojai,1.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Nalbari,2.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Barpeta,21.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Bongaigaon,4.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Kamrup,3.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Kamrup (M),1.0,4.0,20,Needs source-table verification; do not use as confirmed district data,124,26
+2020,Morigaon,,,20,Needs source-table verification; do not use as confirmed district data,124,26
+2020,Nagaon,13.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Golaghat,6.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Sivasagar,5.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Dibrugarh,7.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Tinsukia,3.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26
+2020,Cachar,0.0,8.0,20,Needs source-table verification; do not use as confirmed district data,124,26
+2020,Karimganj,0.0,6.0,20,Needs source-table verification; do not use as confirmed district data,124,26
+2020,Hailakandi,0.0,8.0,20,Needs source-table verification; do not use as confirmed district data,124,26
+2020,West Karbi Anglong,1.0,0.0,20,OCR transcription; verify district columns; blanks are unresolved,124,26

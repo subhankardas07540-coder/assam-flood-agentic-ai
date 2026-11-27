@@ -1,0 +1,4 @@
+year,event_name,start_date,end_date,districts_affected,revenue_circles_affected,villages_affected,population_affected,deaths,landslide_deaths,source_file,source_page,data_level
+2023,First wave,2023-06-11,2023-07-31,30,107,3641,909770,10,1,assam_flood_memorandum_2023.pdf,10,event_summary
+2023,Second wave,2023-08-03,2023-09-13,25,93,2071,672455,8,0,assam_flood_memorandum_2023.pdf,10,event_summary
+2023,Third wave,2023-10-04,2023-10-10,4,7,24,4136,0,0,assam_flood_memorandum_2023.pdf,10,event_summary

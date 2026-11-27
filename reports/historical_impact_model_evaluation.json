@@ -1,0 +1,77 @@
+{
+    "model": "Decision Tree Classifier",
+    "purpose": "Retrospective historical impact classification",
+    "records": 36,
+    "features": [
+        "year",
+        "districts_affected",
+        "deaths"
+    ],
+    "target": "impact_category",
+    "target_thresholds": {
+        "low": "villages_affected <= 657.5",
+        "moderate": "657.5 < villages_affected <= 3736.5",
+        "high": "villages_affected > 3736.5"
+    },
+    "cross_validation": "Leave-One-Out",
+    "decision_tree_accuracy": 0.8888888888888888,
+    "majority_baseline_accuracy": 0.5,
+    "decision_tree_balanced_accuracy": 0.8518518518518517,
+    "decision_tree_macro_f1": 0.8620857699805068,
+    "class_counts": {
+        "Low recorded impact": 18,
+        "Moderate recorded impact": 9,
+        "High recorded impact": 9
+    },
+    "classification_report": {
+        "High recorded impact": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8888888888888888,
+            "f1-score": 0.8888888888888888,
+            "support": 9.0
+        },
+        "Low recorded impact": {
+            "precision": 0.9,
+            "recall": 1.0,
+            "f1-score": 0.9473684210526315,
+            "support": 18.0
+        },
+        "Moderate recorded impact": {
+            "precision": 0.8571428571428571,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.75,
+            "support": 9.0
+        },
+        "accuracy": 0.8888888888888888,
+        "macro avg": {
+            "precision": 0.882010582010582,
+            "recall": 0.8518518518518517,
+            "f1-score": 0.8620857699805068,
+            "support": 36.0
+        },
+        "weighted avg": {
+            "precision": 0.8865079365079365,
+            "recall": 0.8888888888888888,
+            "f1-score": 0.8834064327485379,
+            "support": 36.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            18,
+            0,
+            0
+        ],
+        [
+            2,
+            6,
+            1
+        ],
+        [
+            0,
+            1,
+            8
+        ]
+    ],
+    "warning": "Experimental retrospective classification only. Features include post-event information. This is not a future flood prediction or early-warning model."
+}

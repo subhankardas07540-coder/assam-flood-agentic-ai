@@ -1,0 +1,4 @@
+date,precipitation_mm,location,latitude,longitude,source
+2025-06-01,3.7,Guwahati,26.115992,91.77437,Open-Meteo Historical Weather API
+2025-06-02,0.4,Guwahati,26.115992,91.77437,Open-Meteo Historical Weather API
+2025-06-03,0.6,Guwahati,26.115992,91.77437,Open-Meteo Historical Weather API

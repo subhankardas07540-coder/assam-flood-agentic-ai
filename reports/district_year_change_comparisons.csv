@@ -1,0 +1,464 @@
+year,district,villages_affected,previous_year,previous_value,year_gap,change_ratio,change_type,review_reason,metric,population_affected
+2022,Bajali,173.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2023,Bajali,208.0,2022.0,173.0,1.0,1.2023121387283238,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Bajali,87.0,2023.0,208.0,1.0,0.4182692307692308,consecutive_year,No large change threshold crossed,villages_affected,
+2019,Baksa,55.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,Baksa,37.0,2019.0,55.0,1.0,0.6727272727272727,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Baksa,2.0,2020.0,37.0,1.0,0.05405405405405406,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Baksa,161.0,2021.0,2.0,1.0,80.5,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2023,Baksa,87.0,2022.0,161.0,1.0,0.5403726708074534,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Baksa,19.0,2023.0,87.0,1.0,0.21839080459770116,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Barpeta,71.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Barpeta,832.0,2018.0,71.0,1.0,11.71830985915493,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2020,Barpeta,739.0,2019.0,832.0,1.0,0.8882211538461539,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Barpeta,214.0,2020.0,739.0,1.0,0.2895805142083897,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Barpeta,660.0,2021.0,214.0,1.0,3.0841121495327104,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Barpeta,199.0,2022.0,660.0,1.0,0.3015151515151515,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Barpeta,303.0,2023.0,199.0,1.0,1.5226130653266332,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Barpeta,1.0,2024.0,303.0,1.0,0.0033003300330033004,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2018,Biswanath,26.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Biswanath,149.0,2018.0,26.0,1.0,5.730769230769231,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Biswanath,138.0,2019.0,149.0,1.0,0.9261744966442953,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Biswanath,101.0,2020.0,138.0,1.0,0.7318840579710145,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Biswanath,224.0,2021.0,101.0,1.0,2.217821782178218,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Biswanath,162.0,2022.0,224.0,1.0,0.7232142857142857,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Biswanath,153.0,2023.0,162.0,1.0,0.9444444444444444,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Biswanath,152.0,2024.0,153.0,1.0,0.9934640522875817,consecutive_year,No large change threshold crossed,villages_affected,
+2019,Bongaigaon,216.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,Bongaigaon,148.0,2019.0,216.0,1.0,0.6851851851851852,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Bongaigaon,229.0,2020.0,148.0,1.0,1.5472972972972974,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Bongaigaon,351.0,2021.0,229.0,1.0,1.5327510917030567,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Bongaigaon,276.0,2022.0,351.0,1.0,0.7863247863247863,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Bongaigaon,384.0,2023.0,276.0,1.0,1.391304347826087,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Bongaigaon,25.0,2024.0,384.0,1.0,0.06510416666666667,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2018,Cachar,188.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Cachar,53.0,2018.0,188.0,1.0,0.28191489361702127,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Cachar,14.0,2019.0,53.0,1.0,0.2641509433962264,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Cachar,46.0,2020.0,14.0,1.0,3.2857142857142856,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Cachar,826.0,2021.0,46.0,1.0,17.956521739130434,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2023,Cachar,2.0,2022.0,826.0,1.0,0.002421307506053269,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2024,Cachar,311.0,2023.0,2.0,1.0,155.5,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2025,Cachar,297.0,2024.0,311.0,1.0,0.954983922829582,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Charaideo,55.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Charaideo,29.0,2018.0,55.0,1.0,0.5272727272727272,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Charaideo,5.0,2019.0,29.0,1.0,0.1724137931034483,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Charaideo,42.0,2020.0,5.0,1.0,8.4,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Charaideo,43.0,2021.0,42.0,1.0,1.0238095238095237,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Charaideo,16.0,2022.0,43.0,1.0,0.37209302325581395,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Charaideo,115.0,2023.0,16.0,1.0,7.1875,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Charaideo,51.0,2024.0,115.0,1.0,0.4434782608695652,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Chirang,12.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Chirang,102.0,2018.0,12.0,1.0,8.5,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Chirang,63.0,2019.0,102.0,2.0,0.6176470588235294,reporting_gap,No large change threshold crossed,villages_affected,
+2022,Chirang,115.0,2021.0,63.0,1.0,1.8253968253968254,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Chirang,174.0,2022.0,115.0,1.0,1.5130434782608695,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Chirang,17.0,2023.0,174.0,1.0,0.09770114942528736,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2018,Darrang,23.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Darrang,248.0,2018.0,23.0,1.0,10.782608695652174,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2020,Darrang,214.0,2019.0,248.0,1.0,0.8629032258064516,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Darrang,130.0,2020.0,214.0,1.0,0.6074766355140186,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Darrang,498.0,2021.0,130.0,1.0,3.830769230769231,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Darrang,261.0,2022.0,498.0,1.0,0.5240963855421686,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Darrang,226.0,2023.0,261.0,1.0,0.8659003831417624,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Darrang,117.0,2024.0,226.0,1.0,0.5176991150442478,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Dhemaji,303.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,Dhemaji,145.0,2018.0,303.0,2.0,0.47854785478547857,reporting_gap,No large change threshold crossed,villages_affected,
+2021,Dhemaji,143.0,2020.0,145.0,1.0,0.9862068965517241,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Dhemaji,308.0,2021.0,143.0,1.0,2.1538461538461537,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Dhemaji,270.0,2022.0,308.0,1.0,0.8766233766233766,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Dhemaji,343.0,2023.0,270.0,1.0,1.2703703703703704,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Dhemaji,98.0,2024.0,343.0,1.0,0.2857142857142857,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Dhubri,622.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2021,Dhubri,35.0,2020.0,622.0,1.0,0.05627009646302251,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Dhubri,891.0,2021.0,35.0,1.0,25.457142857142856,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2023,Dhubri,358.0,2022.0,891.0,1.0,0.40179573512906847,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Dhubri,753.0,2023.0,358.0,1.0,2.1033519553072626,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Dibrugarh,14.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Dibrugarh,119.0,2018.0,14.0,1.0,8.5,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Dibrugarh,208.0,2019.0,119.0,1.0,1.7478991596638656,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Dibrugarh,28.0,2020.0,208.0,1.0,0.1346153846153846,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Dibrugarh,130.0,2021.0,28.0,1.0,4.642857142857143,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Dibrugarh,159.0,2022.0,130.0,1.0,1.2230769230769232,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Dibrugarh,364.0,2023.0,159.0,1.0,2.289308176100629,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Dibrugarh,197.0,2024.0,364.0,1.0,0.5412087912087912,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Dima-Hasao,329.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2024,Dima-Hasao,32.0,2022.0,329.0,2.0,0.0972644376899696,reporting_gap,Large change: review original source; not a confirmed error,villages_affected,
+2025,Dima-Hasao,17.0,2024.0,32.0,1.0,0.53125,consecutive_year,No large change threshold crossed,villages_affected,
+2019,Goalpara,268.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,Goalpara,290.0,2019.0,268.0,1.0,1.0820895522388059,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Goalpara,154.0,2020.0,290.0,1.0,0.5310344827586206,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Goalpara,465.0,2021.0,154.0,1.0,3.0194805194805197,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Goalpara,172.0,2022.0,465.0,1.0,0.36989247311827955,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Goalpara,485.0,2023.0,172.0,1.0,2.8197674418604652,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Goalpara,92.0,2024.0,485.0,1.0,0.18969072164948453,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Golaghat,123.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Golaghat,154.0,2018.0,123.0,1.0,1.2520325203252032,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Golaghat,107.0,2019.0,154.0,1.0,0.6948051948051948,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Golaghat,95.0,2020.0,107.0,1.0,0.8878504672897196,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Golaghat,56.0,2021.0,95.0,1.0,0.5894736842105263,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Golaghat,104.0,2022.0,56.0,1.0,1.8571428571428572,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Golaghat,226.0,2023.0,104.0,1.0,2.173076923076923,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Golaghat,249.0,2024.0,226.0,1.0,1.1017699115044248,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Hailakandi,235.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2022,Hailakandi,186.0,2018.0,235.0,4.0,0.7914893617021277,reporting_gap,No large change threshold crossed,villages_affected,
+2024,Hailakandi,127.0,2022.0,186.0,2.0,0.6827956989247311,reporting_gap,No large change threshold crossed,villages_affected,
+2025,Hailakandi,221.0,2024.0,127.0,1.0,1.7401574803149606,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Hojai,89.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Hojai,71.0,2018.0,89.0,1.0,0.797752808988764,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Hojai,102.0,2019.0,71.0,1.0,1.4366197183098592,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Hojai,9.0,2020.0,102.0,1.0,0.08823529411764706,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Hojai,133.0,2021.0,9.0,1.0,14.777777777777779,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2023,Hojai,27.0,2022.0,133.0,1.0,0.20300751879699247,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Hojai,99.0,2023.0,27.0,1.0,3.6666666666666665,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Hojai,79.0,2024.0,99.0,1.0,0.797979797979798,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Jorhat,13.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Jorhat,86.0,2018.0,13.0,1.0,6.615384615384615,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Jorhat,74.0,2019.0,86.0,1.0,0.8604651162790697,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Jorhat,57.0,2020.0,74.0,1.0,0.7702702702702703,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Jorhat,42.0,2021.0,57.0,1.0,0.7368421052631579,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Jorhat,65.0,2022.0,42.0,1.0,1.5476190476190477,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Jorhat,93.0,2023.0,65.0,1.0,1.4307692307692308,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Jorhat,70.0,2024.0,93.0,1.0,0.7526881720430108,consecutive_year,No large change threshold crossed,villages_affected,
+2019,Kamrup,311.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,Kamrup,296.0,2019.0,311.0,1.0,0.9517684887459807,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Kamrup,164.0,2020.0,296.0,1.0,0.5540540540540541,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Kamrup,591.0,2021.0,164.0,1.0,3.6036585365853657,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Kamrup,365.0,2022.0,591.0,1.0,0.6175972927241963,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Kamrup,608.0,2023.0,365.0,1.0,1.6657534246575343,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Kamrup,165.0,2024.0,608.0,1.0,0.2713815789473684,consecutive_year,No large change threshold crossed,villages_affected,
+2019,Kamrup (M),77.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,Kamrup (M),48.0,2019.0,77.0,1.0,0.6233766233766234,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Kamrup (M),86.0,2020.0,48.0,2.0,1.7916666666666667,reporting_gap,No large change threshold crossed,villages_affected,
+2023,Kamrup (M),33.0,2022.0,86.0,1.0,0.38372093023255816,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Kamrup (M),62.0,2023.0,33.0,1.0,1.878787878787879,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Kamrup (M),20.0,2024.0,62.0,1.0,0.3225806451612903,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Kamrup Metropolitan,16.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Karbi Anglong,2.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,Karbi Anglong,4.0,2019.0,2.0,1.0,2.0,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Karbi Anglong,2.0,2020.0,4.0,2.0,0.5,reporting_gap,No large change threshold crossed,villages_affected,
+2024,Karbi Anglong,39.0,2022.0,2.0,2.0,19.5,reporting_gap,Large change: review original source; not a confirmed error,villages_affected,
+2025,Karbi Anglong,54.0,2024.0,39.0,1.0,1.3846153846153846,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Karbi Anglong East,50.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2018,Karbi Anglong West,9.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2022,Karbi Anglong West,37.0,2018.0,9.0,4.0,4.111111111111111,reporting_gap,No large change threshold crossed,villages_affected,
+2024,Karbi Anglong West,26.0,2022.0,37.0,2.0,0.7027027027027027,reporting_gap,No large change threshold crossed,villages_affected,
+2025,Karbi Anglong West,17.0,2024.0,26.0,1.0,0.6538461538461539,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Karimganj,314.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2022,Karimganj,729.0,2018.0,314.0,4.0,2.321656050955414,reporting_gap,No large change threshold crossed,villages_affected,
+2023,Karimganj,2.0,2022.0,729.0,1.0,0.0027434842249657062,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2024,Karimganj,455.0,2023.0,2.0,1.0,227.5,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2018,Kokrajhar,13.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Kokrajhar,597.0,2018.0,13.0,1.0,45.92307692307692,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2020,Kokrajhar,154.0,2019.0,597.0,1.0,0.25795644891122277,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Kokrajhar,9.0,2020.0,154.0,1.0,0.05844155844155844,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Kokrajhar,442.0,2021.0,9.0,1.0,49.111111111111114,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2023,Kokrajhar,384.0,2022.0,442.0,1.0,0.8687782805429864,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Kokrajhar,147.0,2023.0,384.0,1.0,0.3828125,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Kokrajhar,22.0,2024.0,147.0,1.0,0.14965986394557823,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Lakhimpur,63.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Lakhimpur,220.0,2018.0,63.0,1.0,3.492063492063492,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Lakhimpur,266.0,2019.0,220.0,1.0,1.209090909090909,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Lakhimpur,237.0,2020.0,266.0,1.0,0.8909774436090225,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Lakhimpur,379.0,2021.0,237.0,1.0,1.59915611814346,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Lakhimpur,250.0,2022.0,379.0,1.0,0.6596306068601583,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Lakhimpur,379.0,2023.0,250.0,1.0,1.516,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Lakhimpur,221.0,2024.0,379.0,1.0,0.58311345646438,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Majuli,75.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Majuli,91.0,2018.0,75.0,1.0,1.2133333333333334,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Majuli,91.0,2019.0,91.0,1.0,1.0,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Majuli,94.0,2020.0,91.0,1.0,1.032967032967033,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Majuli,93.0,2021.0,94.0,1.0,0.9893617021276596,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Majuli,92.0,2022.0,93.0,1.0,0.989247311827957,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Majuli,108.0,2023.0,92.0,1.0,1.173913043478261,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Majuli,45.0,2024.0,108.0,1.0,0.4166666666666667,consecutive_year,No large change threshold crossed,villages_affected,
+2019,Morigaon,435.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,Morigaon,398.0,2019.0,435.0,1.0,0.9149425287356322,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Morigaon,288.0,2020.0,398.0,1.0,0.7236180904522613,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Morigaon,420.0,2021.0,288.0,1.0,1.4583333333333333,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Morigaon,143.0,2022.0,420.0,1.0,0.3404761904761905,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Morigaon,305.0,2023.0,143.0,1.0,2.132867132867133,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Morigaon,121.0,2024.0,305.0,1.0,0.39672131147540984,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Nagaon,54.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,Nagaon,243.0,2018.0,54.0,2.0,4.5,reporting_gap,No large change threshold crossed,villages_affected,
+2021,Nagaon,41.0,2020.0,243.0,1.0,0.16872427983539096,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Nagaon,381.0,2021.0,41.0,1.0,9.292682926829269,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Nagaon,62.0,2022.0,381.0,1.0,0.16272965879265092,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Nagaon,332.0,2023.0,62.0,1.0,5.354838709677419,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Nagaon,238.0,2024.0,332.0,1.0,0.7168674698795181,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Nalbari,16.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Nalbari,176.0,2018.0,16.0,1.0,11.0,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2020,Nalbari,186.0,2019.0,176.0,1.0,1.0568181818181819,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Nalbari,64.0,2020.0,186.0,1.0,0.34408602150537637,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Nalbari,425.0,2021.0,64.0,1.0,6.640625,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Nalbari,308.0,2022.0,425.0,1.0,0.7247058823529412,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Nalbari,283.0,2023.0,308.0,1.0,0.9188311688311688,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Sivasagar,76.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Sivasagar,37.0,2018.0,76.0,1.0,0.4868421052631579,consecutive_year,No large change threshold crossed,villages_affected,
+2020,Sivasagar,137.0,2019.0,37.0,1.0,3.7027027027027026,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Sivasagar,75.0,2020.0,137.0,1.0,0.5474452554744526,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Sivasagar,51.0,2021.0,75.0,1.0,0.68,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Sivasagar,227.0,2022.0,51.0,1.0,4.450980392156863,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Sivasagar,251.0,2023.0,227.0,1.0,1.105726872246696,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Sivasagar,151.0,2024.0,251.0,1.0,0.601593625498008,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Sonitpur,1.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Sonitpur,102.0,2018.0,1.0,1.0,102.0,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2020,Sonitpur,101.0,2019.0,102.0,1.0,0.9901960784313726,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Sonitpur,56.0,2020.0,101.0,1.0,0.5544554455445545,consecutive_year,No large change threshold crossed,villages_affected,
+2022,Sonitpur,272.0,2021.0,56.0,1.0,4.857142857142857,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Sonitpur,163.0,2022.0,272.0,1.0,0.5992647058823529,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Sonitpur,118.0,2023.0,163.0,1.0,0.7239263803680982,consecutive_year,No large change threshold crossed,villages_affected,
+2025,Sonitpur,96.0,2024.0,118.0,1.0,0.8135593220338984,consecutive_year,No large change threshold crossed,villages_affected,
+2019,South Salmara,143.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2022,South Salmara,94.0,2019.0,143.0,3.0,0.6573426573426573,reporting_gap,No large change threshold crossed,villages_affected,
+2024,South Salmara,133.0,2022.0,94.0,2.0,1.4148936170212767,reporting_gap,No large change threshold crossed,villages_affected,
+2025,South Salmara,3.0,2024.0,133.0,1.0,0.022556390977443608,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2021,South Salmara-Mankachar,41.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2025,Sribhumi,389.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2022,Tamulpur,117.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2023,Tamulpur,108.0,2022.0,117.0,1.0,0.9230769230769231,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Tamulpur,122.0,2023.0,108.0,1.0,1.1296296296296295,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Tinsukia,2.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2019,Tinsukia,63.0,2018.0,2.0,1.0,31.5,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2020,Tinsukia,160.0,2019.0,63.0,1.0,2.5396825396825395,consecutive_year,No large change threshold crossed,villages_affected,
+2021,Tinsukia,8.0,2020.0,160.0,1.0,0.05,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Tinsukia,73.0,2021.0,8.0,1.0,9.125,consecutive_year,No large change threshold crossed,villages_affected,
+2023,Tinsukia,5.0,2022.0,73.0,1.0,0.0684931506849315,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2024,Tinsukia,201.0,2023.0,5.0,1.0,40.2,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2025,Tinsukia,47.0,2024.0,201.0,1.0,0.23383084577114427,consecutive_year,No large change threshold crossed,villages_affected,
+2018,Udalguri,25.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,Udalguri,43.0,2018.0,25.0,2.0,1.72,reporting_gap,No large change threshold crossed,villages_affected,
+2022,Udalguri,323.0,2020.0,43.0,2.0,7.511627906976744,reporting_gap,No large change threshold crossed,villages_affected,
+2023,Udalguri,34.0,2022.0,323.0,1.0,0.10526315789473684,consecutive_year,No large change threshold crossed,villages_affected,
+2024,Udalguri,88.0,2023.0,34.0,1.0,2.588235294117647,consecutive_year,No large change threshold crossed,villages_affected,
+2019,West Karbi Anglong,22.0,,,,,reporting_gap,No large change threshold crossed,villages_affected,
+2020,West Karbi Anglong,46.0,2019.0,22.0,1.0,2.090909090909091,consecutive_year,No large change threshold crossed,villages_affected,
+2021,West Karbi Anglong,1.0,2020.0,46.0,1.0,0.021739130434782608,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Bajali,,,,,,reporting_gap,No large change threshold crossed,population_affected,356000.0
+2023,Bajali,,2022.0,356000.0,1.0,0.8021769662921349,consecutive_year,No large change threshold crossed,population_affected,285575.0
+2024,Bajali,,2023.0,285575.0,1.0,0.04168081939945723,consecutive_year,Large change: review original source; not a confirmed error,population_affected,11903.0
+2015,Baksa,,,,,,reporting_gap,No large change threshold crossed,population_affected,50122.0
+2019,Baksa,,2015.0,50122.0,4.0,0.40052272455209287,reporting_gap,No large change threshold crossed,population_affected,20075.0
+2020,Baksa,,2019.0,20075.0,1.0,1.967521793275218,consecutive_year,No large change threshold crossed,population_affected,39498.0
+2021,Baksa,,2020.0,39498.0,1.0,0.0036457542154033117,consecutive_year,Large change: review original source; not a confirmed error,population_affected,144.0
+2022,Baksa,,2021.0,144.0,1.0,532.1180555555555,consecutive_year,Large change: review original source; not a confirmed error,population_affected,76625.0
+2023,Baksa,,2022.0,76625.0,1.0,0.3575203915171289,consecutive_year,No large change threshold crossed,population_affected,27395.0
+2024,Baksa,,2023.0,27395.0,1.0,0.16517612703048,consecutive_year,No large change threshold crossed,population_affected,4525.0
+2015,Barpeta,,,,,,reporting_gap,No large change threshold crossed,population_affected,262985.0
+2019,Barpeta,,2015.0,262985.0,4.0,6.407019411753522,reporting_gap,No large change threshold crossed,population_affected,1684950.0
+2020,Barpeta,,2019.0,1684950.0,1.0,0.6958265823911689,consecutive_year,No large change threshold crossed,population_affected,1172433.0
+2021,Barpeta,,2020.0,1172433.0,1.0,0.02740028641295494,consecutive_year,Large change: review original source; not a confirmed error,population_affected,32125.0
+2022,Barpeta,,2021.0,32125.0,1.0,37.76062256809338,consecutive_year,Large change: review original source; not a confirmed error,population_affected,1213060.0
+2023,Barpeta,,2022.0,1213060.0,1.0,0.14597876444693586,consecutive_year,No large change threshold crossed,population_affected,177081.0
+2024,Barpeta,,2023.0,177081.0,1.0,0.9605378329690932,consecutive_year,No large change threshold crossed,population_affected,170093.0
+2025,Barpeta,,2024.0,170093.0,1.0,0.0007113755416154691,consecutive_year,Large change: review original source; not a confirmed error,population_affected,121.0
+2019,Biswanath,,,,,,reporting_gap,No large change threshold crossed,population_affected,89756.0
+2020,Biswanath,,2019.0,89756.0,1.0,1.1048175052364186,consecutive_year,No large change threshold crossed,population_affected,99164.0
+2021,Biswanath,,2020.0,99164.0,1.0,0.27772175386228876,consecutive_year,No large change threshold crossed,population_affected,27540.0
+2022,Biswanath,,2021.0,27540.0,1.0,2.7982207697893973,consecutive_year,No large change threshold crossed,population_affected,77063.0
+2023,Biswanath,,2022.0,77063.0,1.0,0.5630328432581135,consecutive_year,No large change threshold crossed,population_affected,43389.0
+2024,Biswanath,,2023.0,43389.0,1.0,1.888243564036968,consecutive_year,No large change threshold crossed,population_affected,81929.0
+2025,Biswanath,,2024.0,81929.0,1.0,0.30508122886889866,consecutive_year,No large change threshold crossed,population_affected,24995.0
+2015,Bongaigaon,,,,,,reporting_gap,No large change threshold crossed,population_affected,401658.0
+2019,Bongaigaon,,2015.0,401658.0,4.0,1.0050764580812532,reporting_gap,No large change threshold crossed,population_affected,403697.0
+2020,Bongaigaon,,2019.0,403697.0,1.0,0.5768559092586767,consecutive_year,No large change threshold crossed,population_affected,232875.0
+2021,Bongaigaon,,2020.0,232875.0,1.0,0.27579602791196994,consecutive_year,No large change threshold crossed,population_affected,64226.0
+2022,Bongaigaon,,2021.0,64226.0,1.0,5.28572540715598,consecutive_year,No large change threshold crossed,population_affected,339481.0
+2023,Bongaigaon,,2022.0,339481.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2024,Bongaigaon,,2023.0,0.0,1.0,,consecutive_year,No large change threshold crossed,population_affected,46837.0
+2025,Bongaigaon,,2024.0,46837.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2015,Cachar,,,,,,reporting_gap,No large change threshold crossed,population_affected,5458.0
+2019,Cachar,,2015.0,5458.0,4.0,3.439538292414804,reporting_gap,No large change threshold crossed,population_affected,18773.0
+2020,Cachar,,2019.0,18773.0,1.0,0.04884674798913333,consecutive_year,Large change: review original source; not a confirmed error,population_affected,917.0
+2022,Cachar,,2020.0,917.0,2.0,1564.6128680479826,reporting_gap,Large change: review original source; not a confirmed error,population_affected,1434750.0
+2023,Cachar,,2022.0,1434750.0,1.0,0.00039379682871580417,consecutive_year,Large change: review original source; not a confirmed error,population_affected,565.0
+2024,Cachar,,2023.0,565.0,1.0,427.56814159292037,consecutive_year,Large change: review original source; not a confirmed error,population_affected,241576.0
+2025,Cachar,,2024.0,241576.0,1.0,0.7103768586283405,consecutive_year,No large change threshold crossed,population_affected,171610.0
+2019,Charaideo,,,,,,reporting_gap,No large change threshold crossed,population_affected,7694.0
+2020,Charaideo,,2019.0,7694.0,1.0,0.08214192877566935,consecutive_year,Large change: review original source; not a confirmed error,population_affected,632.0
+2021,Charaideo,,2020.0,632.0,1.0,7.889240506329114,consecutive_year,No large change threshold crossed,population_affected,4986.0
+2022,Charaideo,,2021.0,4986.0,1.0,1.7661452065784196,consecutive_year,No large change threshold crossed,population_affected,8806.0
+2023,Charaideo,,2022.0,8806.0,1.0,0.08426073131955485,consecutive_year,Large change: review original source; not a confirmed error,population_affected,742.0
+2024,Charaideo,,2023.0,742.0,1.0,93.51752021563343,consecutive_year,Large change: review original source; not a confirmed error,population_affected,69390.0
+2025,Charaideo,,2024.0,69390.0,1.0,0.022654561175961953,consecutive_year,Large change: review original source; not a confirmed error,population_affected,1572.0
+2015,Chirang,,,,,,reporting_gap,No large change threshold crossed,population_affected,23226.0
+2019,Chirang,,2015.0,23226.0,4.0,1.834323602858865,reporting_gap,No large change threshold crossed,population_affected,42604.0
+2020,Chirang,,2019.0,42604.0,1.0,0.9154070040371796,consecutive_year,No large change threshold crossed,population_affected,39000.0
+2022,Chirang,,2020.0,39000.0,2.0,0.5292564102564102,reporting_gap,No large change threshold crossed,population_affected,20641.0
+2023,Chirang,,2022.0,20641.0,1.0,0.8082941717940022,consecutive_year,No large change threshold crossed,population_affected,16684.0
+2024,Chirang,,2023.0,16684.0,1.0,0.12568928314552866,consecutive_year,No large change threshold crossed,population_affected,2097.0
+2015,Darrang,,,,,,reporting_gap,No large change threshold crossed,population_affected,229846.0
+2019,Darrang,,2015.0,229846.0,4.0,1.0925967821932947,reporting_gap,No large change threshold crossed,population_affected,251129.0
+2020,Darrang,,2019.0,251129.0,1.0,0.8126182161359301,consecutive_year,No large change threshold crossed,population_affected,204072.0
+2021,Darrang,,2020.0,204072.0,1.0,0.5373152612803325,consecutive_year,No large change threshold crossed,population_affected,109651.0
+2022,Darrang,,2021.0,109651.0,1.0,5.0879700139533615,consecutive_year,No large change threshold crossed,population_affected,557901.0
+2023,Darrang,,2022.0,557901.0,1.0,0.1602811251458592,consecutive_year,No large change threshold crossed,population_affected,89421.0
+2024,Darrang,,2023.0,89421.0,1.0,2.989588575390568,consecutive_year,No large change threshold crossed,population_affected,267332.0
+2025,Darrang,,2024.0,267332.0,1.0,0.002394026902877321,consecutive_year,Large change: review original source; not a confirmed error,population_affected,640.0
+2015,Dhemaji,,,,,,reporting_gap,No large change threshold crossed,population_affected,360698.0
+2019,Dhemaji,,2015.0,360698.0,4.0,0.44509534291845254,reporting_gap,No large change threshold crossed,population_affected,160545.0
+2020,Dhemaji,,2019.0,160545.0,1.0,0.9070852408981905,consecutive_year,No large change threshold crossed,population_affected,145628.0
+2021,Dhemaji,,2020.0,145628.0,1.0,0.40559507786964044,consecutive_year,No large change threshold crossed,population_affected,59066.0
+2022,Dhemaji,,2021.0,59066.0,1.0,1.9628551112315038,consecutive_year,No large change threshold crossed,population_affected,115938.0
+2023,Dhemaji,,2022.0,115938.0,1.0,0.8056978730010868,consecutive_year,No large change threshold crossed,population_affected,93411.0
+2024,Dhemaji,,2023.0,93411.0,1.0,1.2888310798514093,consecutive_year,No large change threshold crossed,population_affected,120391.0
+2025,Dhemaji,,2024.0,120391.0,1.0,0.24683738817685708,consecutive_year,No large change threshold crossed,population_affected,29717.0
+2015,Dhubri,,,,,,reporting_gap,No large change threshold crossed,population_affected,704522.0
+2019,Dhubri,,2015.0,704522.0,4.0,1.7587186773443555,reporting_gap,No large change threshold crossed,population_affected,1239056.0
+2020,Dhubri,,2019.0,1239056.0,1.0,0.720636516832169,consecutive_year,No large change threshold crossed,population_affected,892909.0
+2021,Dhubri,,2020.0,892909.0,1.0,0.003966809607697985,consecutive_year,Large change: review original source; not a confirmed error,population_affected,3542.0
+2022,Dhubri,,2021.0,3542.0,1.0,171.0347261434218,consecutive_year,Large change: review original source; not a confirmed error,population_affected,605805.0
+2023,Dhubri,,2022.0,605805.0,1.0,0.008187453058327349,consecutive_year,Large change: review original source; not a confirmed error,population_affected,4960.0
+2024,Dhubri,,2023.0,4960.0,1.0,192.24435483870968,consecutive_year,Large change: review original source; not a confirmed error,population_affected,953532.0
+2015,Dibrugarh,,,,,,reporting_gap,No large change threshold crossed,population_affected,146535.0
+2019,Dibrugarh,,2015.0,146535.0,4.0,0.4484457638106937,reporting_gap,No large change threshold crossed,population_affected,65713.0
+2020,Dibrugarh,,2019.0,65713.0,1.0,1.114832681508986,consecutive_year,No large change threshold crossed,population_affected,73259.0
+2022,Dibrugarh,,2020.0,73259.0,2.0,0.361047789350114,reporting_gap,No large change threshold crossed,population_affected,26450.0
+2023,Dibrugarh,,2022.0,26450.0,1.0,0.6985633270321361,consecutive_year,No large change threshold crossed,population_affected,18477.0
+2024,Dibrugarh,,2023.0,18477.0,1.0,3.7647886561671267,consecutive_year,No large change threshold crossed,population_affected,69562.0
+2025,Dibrugarh,,2024.0,69562.0,1.0,0.3512262442137949,consecutive_year,No large change threshold crossed,population_affected,24432.0
+2022,Dima-Hasao,,,,,,reporting_gap,No large change threshold crossed,population_affected,4804.0
+2024,Dima-Hasao,,2022.0,4804.0,2.0,0.18463780183180684,reporting_gap,No large change threshold crossed,population_affected,887.0
+2025,Dima-Hasao,,2024.0,887.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2015,Goalpara,,,,,,reporting_gap,No large change threshold crossed,population_affected,127306.0
+2019,Goalpara,,2015.0,127306.0,4.0,2.656308422226761,reporting_gap,No large change threshold crossed,population_affected,338164.0
+2020,Goalpara,,2019.0,338164.0,1.0,1.3913308335600478,consecutive_year,No large change threshold crossed,population_affected,470498.0
+2021,Goalpara,,2020.0,470498.0,1.0,0.0008756679093216124,consecutive_year,Large change: review original source; not a confirmed error,population_affected,412.0
+2022,Goalpara,,2021.0,412.0,1.0,690.2135922330098,consecutive_year,Large change: review original source; not a confirmed error,population_affected,284368.0
+2023,Goalpara,,2022.0,284368.0,1.0,0.03235244471951837,consecutive_year,Large change: review original source; not a confirmed error,population_affected,9200.0
+2024,Goalpara,,2023.0,9200.0,1.0,11.843043478260869,consecutive_year,Large change: review original source; not a confirmed error,population_affected,108956.0
+2025,Goalpara,,2024.0,108956.0,1.0,0.011701971438011674,consecutive_year,Large change: review original source; not a confirmed error,population_affected,1275.0
+2015,Golaghat,,,,,,reporting_gap,No large change threshold crossed,population_affected,65909.0
+2019,Golaghat,,2015.0,65909.0,4.0,2.0092248403101247,reporting_gap,No large change threshold crossed,population_affected,132426.0
+2020,Golaghat,,2019.0,132426.0,1.0,0.9427378309395436,consecutive_year,No large change threshold crossed,population_affected,124843.0
+2021,Golaghat,,2020.0,124843.0,1.0,0.7717373020513766,consecutive_year,No large change threshold crossed,population_affected,96346.0
+2022,Golaghat,,2021.0,96346.0,1.0,0.29012102214933677,consecutive_year,No large change threshold crossed,population_affected,27952.0
+2023,Golaghat,,2022.0,27952.0,1.0,2.177268174012593,consecutive_year,No large change threshold crossed,population_affected,60859.0
+2024,Golaghat,,2023.0,60859.0,1.0,1.9899439688460212,consecutive_year,No large change threshold crossed,population_affected,121106.0
+2025,Golaghat,,2024.0,121106.0,1.0,0.43468531699502916,consecutive_year,No large change threshold crossed,population_affected,52643.0
+2022,Hailakandi,,,,,,reporting_gap,No large change threshold crossed,population_affected,256019.0
+2024,Hailakandi,,2022.0,256019.0,2.0,0.14948499916021857,reporting_gap,No large change threshold crossed,population_affected,38271.0
+2025,Hailakandi,,2024.0,38271.0,1.0,5.7225836795484835,consecutive_year,No large change threshold crossed,population_affected,219009.0
+2019,Hojai,,,,,,reporting_gap,No large change threshold crossed,population_affected,9401.0
+2020,Hojai,,2019.0,9401.0,1.0,10.046271673226252,consecutive_year,Large change: review original source; not a confirmed error,population_affected,94445.0
+2021,Hojai,,2020.0,94445.0,1.0,0.03742919159299063,consecutive_year,Large change: review original source; not a confirmed error,population_affected,3535.0
+2022,Hojai,,2021.0,3535.0,1.0,43.7001414427157,consecutive_year,Large change: review original source; not a confirmed error,population_affected,154480.0
+2023,Hojai,,2022.0,154480.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2024,Hojai,,2023.0,0.0,1.0,,consecutive_year,No large change threshold crossed,population_affected,126813.0
+2025,Hojai,,2024.0,126813.0,1.0,0.1407663252190233,consecutive_year,No large change threshold crossed,population_affected,17851.0
+2015,Jorhat,,,,,,reporting_gap,No large change threshold crossed,population_affected,94117.0
+2019,Jorhat,,2015.0,94117.0,4.0,0.7003198146987261,reporting_gap,No large change threshold crossed,population_affected,65912.0
+2020,Jorhat,,2019.0,65912.0,1.0,0.8848768054375531,consecutive_year,No large change threshold crossed,population_affected,58324.0
+2021,Jorhat,,2020.0,58324.0,1.0,0.3145874768534394,consecutive_year,No large change threshold crossed,population_affected,18348.0
+2022,Jorhat,,2021.0,18348.0,1.0,0.023599302376280794,consecutive_year,Large change: review original source; not a confirmed error,population_affected,433.0
+2023,Jorhat,,2022.0,433.0,1.0,19.74364896073903,consecutive_year,Large change: review original source; not a confirmed error,population_affected,8549.0
+2024,Jorhat,,2023.0,8549.0,1.0,5.633290443326705,consecutive_year,No large change threshold crossed,population_affected,48159.0
+2025,Jorhat,,2024.0,48159.0,1.0,0.06526298303536203,consecutive_year,Large change: review original source; not a confirmed error,population_affected,3143.0
+2015,Kamrup,,,,,,reporting_gap,No large change threshold crossed,population_affected,36655.0
+2019,Kamrup,,2015.0,36655.0,4.0,5.30555176647115,reporting_gap,No large change threshold crossed,population_affected,194475.0
+2020,Kamrup,,2019.0,194475.0,1.0,1.0404576423704845,consecutive_year,No large change threshold crossed,population_affected,202343.0
+2021,Kamrup,,2020.0,202343.0,1.0,0.019852428796647278,consecutive_year,Large change: review original source; not a confirmed error,population_affected,4017.0
+2022,Kamrup,,2021.0,4017.0,1.0,223.33059497137168,consecutive_year,Large change: review original source; not a confirmed error,population_affected,897119.0
+2023,Kamrup,,2022.0,897119.0,1.0,0.0002630643203410027,consecutive_year,Large change: review original source; not a confirmed error,population_affected,236.0
+2024,Kamrup,,2023.0,236.0,1.0,81.48305084745763,consecutive_year,Large change: review original source; not a confirmed error,population_affected,19230.0
+2025,Kamrup,,2024.0,19230.0,1.0,0.016640665626625067,consecutive_year,Large change: review original source; not a confirmed error,population_affected,320.0
+2015,Kamrup (M),,,,,,reporting_gap,No large change threshold crossed,population_affected,42395.0
+2019,Kamrup (M),,2015.0,42395.0,4.0,1.6863781106262532,reporting_gap,No large change threshold crossed,population_affected,71494.0
+2020,Kamrup (M),,2019.0,71494.0,1.0,1.7325649704870338,consecutive_year,No large change threshold crossed,population_affected,123868.0
+2022,Kamrup (M),,2020.0,123868.0,2.0,0.38373106855685085,reporting_gap,No large change threshold crossed,population_affected,47532.0
+2023,Kamrup (M),,2022.0,47532.0,1.0,0.06561895144323823,consecutive_year,Large change: review original source; not a confirmed error,population_affected,3119.0
+2024,Kamrup (M),,2023.0,3119.0,1.0,18.890670086566207,consecutive_year,Large change: review original source; not a confirmed error,population_affected,58920.0
+2025,Kamrup (M),,2024.0,58920.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2021,Kamrup Metropolitan,,,,,,reporting_gap,No large change threshold crossed,population_affected,15692.0
+2019,Karbi Anglong,,,,,,reporting_gap,No large change threshold crossed,population_affected,1072.0
+2020,Karbi Anglong,,2019.0,1072.0,1.0,1.9906716417910448,consecutive_year,No large change threshold crossed,population_affected,2134.0
+2022,Karbi Anglong,,2020.0,2134.0,2.0,0.0,reporting_gap,Large change: review original source; not a confirmed error,population_affected,0.0
+2024,Karbi Anglong,,2022.0,0.0,2.0,,reporting_gap,No large change threshold crossed,population_affected,4714.0
+2025,Karbi Anglong,,2024.0,4714.0,1.0,3.9571489181162494,consecutive_year,No large change threshold crossed,population_affected,18654.0
+2022,Karbi Anglong West,,,,,,reporting_gap,No large change threshold crossed,population_affected,43432.0
+2024,Karbi Anglong West,,2022.0,43432.0,2.0,0.2039049548719838,reporting_gap,No large change threshold crossed,population_affected,8856.0
+2025,Karbi Anglong West,,2024.0,8856.0,1.0,0.3756775067750677,consecutive_year,No large change threshold crossed,population_affected,3327.0
+2015,Karimganj,,,,,,reporting_gap,No large change threshold crossed,population_affected,18800.0
+2022,Karimganj,,2015.0,18800.0,7.0,16.413882978723404,reporting_gap,Large change: review original source; not a confirmed error,population_affected,308581.0
+2023,Karimganj,,2022.0,308581.0,1.0,0.000693497007268756,consecutive_year,Large change: review original source; not a confirmed error,population_affected,214.0
+2024,Karimganj,,2023.0,214.0,1.0,1225.8411214953271,consecutive_year,Large change: review original source; not a confirmed error,population_affected,262330.0
+2015,Kokrajhar,,,,,,reporting_gap,No large change threshold crossed,population_affected,164831.0
+2019,Kokrajhar,,2015.0,164831.0,4.0,2.213430726016344,reporting_gap,No large change threshold crossed,population_affected,364842.0
+2020,Kokrajhar,,2019.0,364842.0,1.0,0.14243425921357739,consecutive_year,No large change threshold crossed,population_affected,51966.0
+2022,Kokrajhar,,2020.0,51966.0,2.0,1.875110649270677,reporting_gap,No large change threshold crossed,population_affected,97442.0
+2023,Kokrajhar,,2022.0,97442.0,1.0,0.08978674493544878,consecutive_year,Large change: review original source; not a confirmed error,population_affected,8749.0
+2024,Kokrajhar,,2023.0,8749.0,1.0,3.7294547948336954,consecutive_year,No large change threshold crossed,population_affected,32629.0
+2025,Kokrajhar,,2024.0,32629.0,1.0,0.06763921664776733,consecutive_year,Large change: review original source; not a confirmed error,population_affected,2207.0
+2015,Lakhimpur,,,,,,reporting_gap,No large change threshold crossed,population_affected,135158.0
+2019,Lakhimpur,,2015.0,135158.0,4.0,0.8847570990988325,reporting_gap,No large change threshold crossed,population_affected,119582.0
+2020,Lakhimpur,,2019.0,119582.0,1.0,1.5165576759044004,consecutive_year,No large change threshold crossed,population_affected,181353.0
+2021,Lakhimpur,,2020.0,181353.0,1.0,0.7774064945162198,consecutive_year,No large change threshold crossed,population_affected,140985.0
+2022,Lakhimpur,,2021.0,140985.0,1.0,1.2840302159804236,consecutive_year,No large change threshold crossed,population_affected,181029.0
+2023,Lakhimpur,,2022.0,181029.0,1.0,0.6865364112932182,consecutive_year,No large change threshold crossed,population_affected,124283.0
+2024,Lakhimpur,,2023.0,124283.0,1.0,1.4083261588471472,consecutive_year,No large change threshold crossed,population_affected,175031.0
+2025,Lakhimpur,,2024.0,175031.0,1.0,0.3601990504539196,consecutive_year,No large change threshold crossed,population_affected,63046.0
+2019,Majuli,,,,,,reporting_gap,No large change threshold crossed,population_affected,78567.0
+2020,Majuli,,2019.0,78567.0,1.0,0.805414486998358,consecutive_year,No large change threshold crossed,population_affected,63279.0
+2021,Majuli,,2020.0,63279.0,1.0,1.0351459409914823,consecutive_year,No large change threshold crossed,population_affected,65503.0
+2022,Majuli,,2021.0,65503.0,1.0,0.2656824878249851,consecutive_year,No large change threshold crossed,population_affected,17403.0
+2023,Majuli,,2022.0,17403.0,1.0,3.7568809975291617,consecutive_year,No large change threshold crossed,population_affected,65381.0
+2024,Majuli,,2023.0,65381.0,1.0,1.4543368868631559,consecutive_year,No large change threshold crossed,population_affected,95086.0
+2025,Majuli,,2024.0,95086.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2015,Morigaon,,,,,,reporting_gap,No large change threshold crossed,population_affected,285754.0
+2019,Morigaon,,2015.0,285754.0,4.0,2.6639172155070443,reporting_gap,No large change threshold crossed,population_affected,761225.0
+2020,Morigaon,,2019.0,761225.0,1.0,0.5695228086308253,consecutive_year,No large change threshold crossed,population_affected,433535.0
+2021,Morigaon,,2020.0,433535.0,1.0,0.13699701292859862,consecutive_year,No large change threshold crossed,population_affected,59393.0
+2022,Morigaon,,2021.0,59393.0,1.0,3.313875372518647,consecutive_year,No large change threshold crossed,population_affected,196821.0
+2023,Morigaon,,2022.0,196821.0,1.0,0.22447299830810738,consecutive_year,No large change threshold crossed,population_affected,44181.0
+2024,Morigaon,,2023.0,44181.0,1.0,3.5469545732328376,consecutive_year,No large change threshold crossed,population_affected,156708.0
+2025,Morigaon,,2024.0,156708.0,1.0,0.019214079689613806,consecutive_year,Large change: review original source; not a confirmed error,population_affected,3011.0
+2015,Nagaon,,,,,,reporting_gap,No large change threshold crossed,population_affected,107067.0
+2020,Nagaon,,2015.0,107067.0,5.0,2.7907198296393845,reporting_gap,No large change threshold crossed,population_affected,298794.0
+2022,Nagaon,,2020.0,298794.0,2.0,1.9007811401835377,reporting_gap,No large change threshold crossed,population_affected,567942.0
+2023,Nagaon,,2022.0,567942.0,1.0,0.019267812558324618,consecutive_year,Large change: review original source; not a confirmed error,population_affected,10943.0
+2024,Nagaon,,2023.0,10943.0,1.0,40.927076670017364,consecutive_year,Large change: review original source; not a confirmed error,population_affected,447865.0
+2025,Nagaon,,2024.0,447865.0,1.0,0.23472698246123275,consecutive_year,No large change threshold crossed,population_affected,105126.0
+2015,Nalbari,,,,,,reporting_gap,No large change threshold crossed,population_affected,135749.0
+2019,Nalbari,,2015.0,135749.0,4.0,1.7208745552453426,reporting_gap,No large change threshold crossed,population_affected,233607.0
+2020,Nalbari,,2019.0,233607.0,1.0,0.8300393395745846,consecutive_year,No large change threshold crossed,population_affected,193903.0
+2022,Nalbari,,2020.0,193903.0,2.0,2.573915823891327,reporting_gap,No large change threshold crossed,population_affected,499090.0
+2023,Nalbari,,2022.0,499090.0,1.0,0.3117834458714861,consecutive_year,No large change threshold crossed,population_affected,155608.0
+2024,Nalbari,,2023.0,155608.0,1.0,0.7246799650403578,consecutive_year,No large change threshold crossed,population_affected,112766.0
+2015,Sivasagar,,,,,,reporting_gap,No large change threshold crossed,population_affected,26374.0
+2019,Sivasagar,,2015.0,26374.0,4.0,1.4098733601273983,reporting_gap,No large change threshold crossed,population_affected,37184.0
+2020,Sivasagar,,2019.0,37184.0,1.0,2.5345040877796903,consecutive_year,No large change threshold crossed,population_affected,94243.0
+2022,Sivasagar,,2020.0,94243.0,2.0,0.13608437761955794,reporting_gap,No large change threshold crossed,population_affected,12825.0
+2023,Sivasagar,,2022.0,12825.0,1.0,3.8182456140350878,consecutive_year,No large change threshold crossed,population_affected,48969.0
+2024,Sivasagar,,2023.0,48969.0,1.0,3.1215054422185466,consecutive_year,No large change threshold crossed,population_affected,152857.0
+2025,Sivasagar,,2024.0,152857.0,1.0,0.08292718030577599,consecutive_year,Large change: review original source; not a confirmed error,population_affected,12676.0
+2015,Sonitpur,,,,,,reporting_gap,No large change threshold crossed,population_affected,156309.0
+2019,Sonitpur,,2015.0,156309.0,4.0,0.8267342251565809,reporting_gap,No large change threshold crossed,population_affected,129226.0
+2020,Sonitpur,,2019.0,129226.0,1.0,1.0386764273443425,consecutive_year,No large change threshold crossed,population_affected,134224.0
+2021,Sonitpur,,2020.0,134224.0,1.0,0.5672904994635832,consecutive_year,No large change threshold crossed,population_affected,76144.0
+2022,Sonitpur,,2021.0,76144.0,1.0,1.2629622819920152,consecutive_year,No large change threshold crossed,population_affected,96167.0
+2023,Sonitpur,,2022.0,96167.0,1.0,0.2278536296234675,consecutive_year,No large change threshold crossed,population_affected,21912.0
+2024,Sonitpur,,2023.0,21912.0,1.0,3.7139010587805767,consecutive_year,No large change threshold crossed,population_affected,81379.0
+2025,Sonitpur,,2024.0,81379.0,1.0,0.5840573120829698,consecutive_year,No large change threshold crossed,population_affected,47530.0
+2019,South Salmara,,,,,,reporting_gap,No large change threshold crossed,population_affected,554974.0
+2020,South Salmara,,2019.0,554974.0,1.0,0.44943186527657153,consecutive_year,No large change threshold crossed,population_affected,249423.0
+2022,South Salmara,,2020.0,249423.0,2.0,0.7174719252033693,reporting_gap,No large change threshold crossed,population_affected,178954.0
+2024,South Salmara,,2022.0,178954.0,2.0,0.5745666484124412,reporting_gap,No large change threshold crossed,population_affected,102821.0
+2025,Sribhumi,,,,,,reporting_gap,No large change threshold crossed,population_affected,295502.0
+2022,Tamulpur,,,,,,reporting_gap,No large change threshold crossed,population_affected,39355.0
+2023,Tamulpur,,2022.0,39355.0,1.0,0.575454198958201,consecutive_year,No large change threshold crossed,population_affected,22647.0
+2024,Tamulpur,,2023.0,22647.0,1.0,1.036826069678103,consecutive_year,No large change threshold crossed,population_affected,23481.0
+2015,Tinsukia,,,,,,reporting_gap,No large change threshold crossed,population_affected,84799.0
+2019,Tinsukia,,2015.0,84799.0,4.0,0.4481302845552424,reporting_gap,No large change threshold crossed,population_affected,38001.0
+2020,Tinsukia,,2019.0,38001.0,1.0,2.3948580300518407,consecutive_year,No large change threshold crossed,population_affected,91007.0
+2022,Tinsukia,,2020.0,91007.0,2.0,0.2889557946092059,reporting_gap,No large change threshold crossed,population_affected,26297.0
+2023,Tinsukia,,2022.0,26297.0,1.0,0.12446286648667149,consecutive_year,No large change threshold crossed,population_affected,3273.0
+2024,Tinsukia,,2023.0,3273.0,1.0,23.02322028719829,consecutive_year,Large change: review original source; not a confirmed error,population_affected,75355.0
+2025,Tinsukia,,2024.0,75355.0,1.0,0.27369119501028466,consecutive_year,No large change threshold crossed,population_affected,20624.0
+2015,Udalguri,,,,,,reporting_gap,No large change threshold crossed,population_affected,635.0
+2019,Udalguri,,2015.0,635.0,4.0,10.89763779527559,reporting_gap,Large change: review original source; not a confirmed error,population_affected,6920.0
+2020,Udalguri,,2019.0,6920.0,1.0,1.1433526011560693,consecutive_year,No large change threshold crossed,population_affected,7912.0
+2022,Udalguri,,2020.0,7912.0,2.0,10.126516683518705,reporting_gap,Large change: review original source; not a confirmed error,population_affected,80121.0
+2023,Udalguri,,2022.0,80121.0,1.0,0.016612373784650716,consecutive_year,Large change: review original source; not a confirmed error,population_affected,1331.0
+2024,Udalguri,,2023.0,1331.0,1.0,1.670924117205109,consecutive_year,No large change threshold crossed,population_affected,2224.0
+2019,West Karbi Anglong,,,,,,reporting_gap,No large change threshold crossed,population_affected,10158.0
+2020,West Karbi Anglong,,2019.0,10158.0,1.0,1.2452254380783618,consecutive_year,No large change threshold crossed,population_affected,12649.0
+2021,West Karbi Anglong,,2020.0,12649.0,1.0,0.010751838089967587,consecutive_year,Large change: review original source; not a confirmed error,population_affected,136.0

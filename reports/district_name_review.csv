@@ -1,0 +1,49 @@
+year,district,villages_affected,population_affected,flood_deaths,urban_flood_deaths,landslide_deaths,data_status
+2015,Kamrup,,36655.0,,,,transcribed_from_official_table
+2017,Kamrup,,,2.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2019,Kamrup,311.0,194475.0,,,,OCR extracted; review required; not final snapshot
+2020,Kamrup,296.0,202343.0,3.0,,0.0,OCR transcription; review required
+2021,Kamrup,164.0,4017.0,1.0,,0.0,transcribed_from_official_table
+2022,Kamrup,591.0,897119.0,,,,Status not specified
+2023,Kamrup,365.0,236.0,,,,Status not specified
+2024,Kamrup,608.0,19230.0,,,,Status not specified
+2025,Kamrup,165.0,320.0,3.0,0.0,0.0,Status not specified
+2015,Kamrup (M),,42395.0,,,,transcribed_from_official_table
+2017,Kamrup (M),,,8.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2019,Kamrup (M),77.0,71494.0,,,,OCR extracted; review required; not final snapshot
+2020,Kamrup (M),48.0,123868.0,1.0,,4.0,OCR transcription; review required
+2022,Kamrup (M),86.0,47532.0,,,,Status not specified
+2023,Kamrup (M),33.0,3119.0,,,,Status not specified
+2024,Kamrup (M),62.0,58920.0,0.0,2.0,3.0,Status not specified
+2025,Kamrup (M),20.0,0.0,1.0,1.0,7.0,Status not specified
+2021,Kamrup Metropolitan,16.0,15692.0,0.0,,4.0,transcribed_from_official_table
+2015,Karbi Anglong,,,1.0,,,transcribed_from_official_table
+2019,Karbi Anglong,2.0,1072.0,,,,OCR extracted; review required; not final snapshot
+2020,Karbi Anglong,4.0,2134.0,,,,OCR extracted; review required
+2022,Karbi Anglong,2.0,0.0,,,,Status not specified
+2024,Karbi Anglong,39.0,4714.0,,,,Status not specified
+2025,Karbi Anglong,54.0,18654.0,,,,Status not specified
+2018,Karbi Anglong East,50.0,,,,,OCR extracted; village total reconciled; review source table
+2018,Karbi Anglong West,9.0,,,,,OCR extracted; village total reconciled; review source table
+2022,Karbi Anglong West,37.0,43432.0,,,,Status not specified
+2024,Karbi Anglong West,26.0,8856.0,1.0,0.0,0.0,Status not specified
+2025,Karbi Anglong West,17.0,3327.0,,,,Status not specified
+2015,Karimganj,,18800.0,,,,transcribed_from_official_table
+2017,Karimganj,,,2.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2018,Karimganj,314.0,,,,,OCR extracted; village total reconciled; review source table
+2020,Karimganj,,,0.0,,6.0,Status not specified
+2021,Karimganj,,,0.0,,1.0,transcribed_from_official_table
+2022,Karimganj,729.0,308581.0,,,,Status not specified
+2023,Karimganj,2.0,214.0,,,,Status not specified
+2024,Karimganj,455.0,262330.0,4.0,0.0,6.0,Status not specified
+2017,South Salmara,,,8.0,,,Deaths transcribed from memorandum; other district metrics unavailable in inspected tables
+2019,South Salmara,143.0,554974.0,,,,OCR extracted; review required; not final snapshot
+2020,South Salmara,,249423.0,1.0,,0.0,Partial OCR transcription; review required
+2022,South Salmara,94.0,178954.0,,,,Status not specified
+2024,South Salmara,133.0,102821.0,2.0,0.0,0.0,Status not specified
+2025,South Salmara,3.0,,,,,Status not specified
+2021,South Salmara-Mankachar,41.0,,,,,needs_review
+2025,Sribhumi,389.0,295502.0,4.0,0.0,0.0,Status not specified
+2019,West Karbi Anglong,22.0,10158.0,,,,OCR extracted; review required; not final snapshot
+2020,West Karbi Anglong,46.0,12649.0,1.0,,0.0,OCR transcription; review required
+2021,West Karbi Anglong,1.0,136.0,,,,ocr_extracted_unverified

@@ -1,0 +1,25 @@
+year,event_name,start_date,end_date,districts_affected,villages_affected,population_affected_lakh,human_lives_lost,crop_area_affected_thousand_ha,source_file,source_page,data_level,population_affected,deaths,crop_area_affected_ha,deaths_note
+2015,First wave,2015-06-02,2015-06-25,20,989,4.55,5.0,21.26,assam_flood_memorandum_2015.pdf,2,event_summary,,,,
+2015,Second wave,2015-06-27,2015-07-31,11,444,2.32,2.0,24.39,assam_flood_memorandum_2015.pdf,2,event_summary,,,,
+2015,Third wave,2015-08-05,2015-08-09,1,5,,0.0,0.53,assam_flood_memorandum_2015.pdf,2,event_summary,,,,
+2015,Fourth wave,2015-08-13,2015-09-17,25,4695,36.41,57.0,329.42,assam_flood_memorandum_2015.pdf,2,event_summary,,,,
+2015,Fifth wave,2015-09-21,2015-09-28,4,51,0.24,2.0,2.55,assam_flood_memorandum_2015.pdf,2,event_summary,,,,
+2016,First wave,2016-04-22,2016-05-05,7,363,1.38,8.0,,assam_flood_memorandum_2016.pdf,4,event_summary,,,,
+2016,Second wave,2016-05-18,2016-05-29,3,225,1.41,0.0,,assam_flood_memorandum_2016.pdf,4,event_summary,,,,
+2016,Third wave,2016-06-15,2016-08-05,25,4072,37.65,36.0,,assam_flood_memorandum_2016.pdf,4,event_summary,,,,
+2017,First wave,2017-03-31,2017-04-27,4,18,,,,assam_flood_memorandum_2017.pdf,4,event_summary,5692.0,1.0,6446.26,
+2017,Second wave,2017-05-17,2017-07-19,29,4023,,,,assam_flood_memorandum_2017.pdf,4,event_summary,2531088.0,83.0,205695.93,
+2017,Third wave,2017-08-10,2017-09-30,28,4663,,,,assam_flood_memorandum_2017.pdf,4,event_summary,4808770.0,76.0,271373.63,
+2017,Fourth wave,2017-10-01,2017-10-05,6,118,,,,assam_flood_memorandum_2017.pdf,4,event_summary,92168.0,0.0,1294.22,
+2018,First wave,2018-06-13,2018-07-17,21,1224,,,,assam_flood_memorandum_2018.pdf,4,event_summary,1017968.0,31.0,12884.0,
+2018,Second wave,2018-07-28,2018-10-04,16,898,,,,assam_flood_memorandum_2018.pdf,4,event_summary,387083.0,14.0,35289.9,
+2019,First wave,2019-05-03,2019-06-11,6,89,0.59896,0.0,,assam_flood_memorandum_2019.pdf,9,event_summary,59896.0,,,Nil reported
+2019,Second wave,2019-06-16,2019-09-02,32,6322,72.98899,99.0,,assam_flood_memorandum_2019.pdf,9,event_summary,7298899.0,,,"Floods, landslides and flash floods combined"
+2019,Third wave,2019-09-13,,4,165,0.58022,2.0,,assam_flood_memorandum_2019.pdf,9,event_summary,58022.0,,,Source says 'till date'; end date unknown
+2020,First wave,2020-05-22,2020-06-12,13,550,4.92208,10.0,,assam_flood_memorandum_2020.pdf,11,event_summary,492208.0,,,
+2020,Second wave,2020-06-18,2020-09-04,30,5269,55.91974,105.0,,assam_flood_memorandum_2020.pdf,11,event_summary,5591974.0,,,
+2020,Third wave,2020-09-06,2020-10-15,21,765,4.2492,8.0,,assam_flood_memorandum_2020.pdf,11,event_summary,424920.0,,,
+2020,Fourth wave,2020-10-19,2020-10-28,3,42,0.1574,1.0,,assam_flood_memorandum_2020.pdf,11,event_summary,15740.0,,,
+2021,1st wave,2021-06-01,2021-06-13,12,114,,,,assam_flood_memorandum_2021.pdf,11,event_summary,41262.0,0.0,,
+2021,2nd wave,2021-06-23,2021-08-03,15,359,,,,assam_flood_memorandum_2021.pdf,11,event_summary,24076.0,8.0,,
+2021,3rd wave,2021-08-13,2021-09-18,27,2144,,,,assam_flood_memorandum_2021.pdf,11,event_summary,893837.0,0.0,,

@@ -1,0 +1,4 @@
+year,event_name,start_date,end_date,districts_affected,villages_affected,population_affected,deaths,source_file,source_page,data_level
+2021,1st wave,2021-06-01,2021-06-13,12,114,41262,0,assam_flood_memorandum_2021.pdf,11,event_summary
+2021,2nd wave,2021-06-23,2021-08-03,15,359,24076,8,assam_flood_memorandum_2021.pdf,11,event_summary
+2021,3rd wave,2021-08-13,2021-09-18,27,2144,893837,0,assam_flood_memorandum_2021.pdf,11,event_summary

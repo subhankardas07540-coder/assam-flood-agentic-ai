@@ -1,0 +1,5 @@
+year,event_name,start_date,end_date,districts_affected,villages_affected,population_affected,human_lives_lost,deaths_note,population_affected_lakh,crop_area_affected_thousand_ha,source_file,source_page,data_level
+2020,First wave,2020-05-22,2020-06-12,13,550,492208,10,,4.92208,,assam_flood_memorandum_2020.pdf,11,event_summary
+2020,Second wave,2020-06-18,2020-09-04,30,5269,5591974,105,,55.91974,,assam_flood_memorandum_2020.pdf,11,event_summary
+2020,Third wave,2020-09-06,2020-10-15,21,765,424920,8,,4.2492,,assam_flood_memorandum_2020.pdf,11,event_summary
+2020,Fourth wave,2020-10-19,2020-10-28,3,42,15740,1,,0.1574,,assam_flood_memorandum_2020.pdf,11,event_summary

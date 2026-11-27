@@ -1,0 +1,5 @@
+year,event_name,start_date,end_date,districts_affected,villages_affected,population_affected,deaths,crop_area_affected_ha,source_file,source_page,data_level
+2017,First wave,2017-03-31,2017-04-27,4,18,5692,1,6446.26,assam_flood_memorandum_2017.pdf,4,event_summary
+2017,Second wave,2017-05-17,2017-07-19,29,4023,2531088,83,205695.93,assam_flood_memorandum_2017.pdf,4,event_summary
+2017,Third wave,2017-08-10,2017-09-30,28,4663,4808770,76,271373.63,assam_flood_memorandum_2017.pdf,4,event_summary
+2017,Fourth wave,2017-10-01,2017-10-05,6,118,92168,0,1294.22,assam_flood_memorandum_2017.pdf,4,event_summary

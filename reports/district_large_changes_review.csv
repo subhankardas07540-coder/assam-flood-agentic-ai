@@ -1,0 +1,88 @@
+year,district,villages_affected,previous_year,previous_value,year_gap,change_ratio,change_type,review_reason,metric,population_affected
+2021,Baksa,2.0,2020.0,37.0,1.0,0.05405405405405406,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Baksa,161.0,2021.0,2.0,1.0,80.5,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2019,Barpeta,832.0,2018.0,71.0,1.0,11.71830985915493,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2025,Barpeta,1.0,2024.0,303.0,1.0,0.0033003300330033004,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2025,Bongaigaon,25.0,2024.0,384.0,1.0,0.06510416666666667,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Cachar,826.0,2021.0,46.0,1.0,17.956521739130434,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2023,Cachar,2.0,2022.0,826.0,1.0,0.002421307506053269,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2024,Cachar,311.0,2023.0,2.0,1.0,155.5,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2024,Chirang,17.0,2023.0,174.0,1.0,0.09770114942528736,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2019,Darrang,248.0,2018.0,23.0,1.0,10.782608695652174,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2021,Dhubri,35.0,2020.0,622.0,1.0,0.05627009646302251,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Dhubri,891.0,2021.0,35.0,1.0,25.457142857142856,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2024,Dima-Hasao,32.0,2022.0,329.0,2.0,0.0972644376899696,reporting_gap,Large change: review original source; not a confirmed error,villages_affected,
+2021,Hojai,9.0,2020.0,102.0,1.0,0.08823529411764706,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Hojai,133.0,2021.0,9.0,1.0,14.777777777777779,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2024,Karbi Anglong,39.0,2022.0,2.0,2.0,19.5,reporting_gap,Large change: review original source; not a confirmed error,villages_affected,
+2023,Karimganj,2.0,2022.0,729.0,1.0,0.0027434842249657062,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2024,Karimganj,455.0,2023.0,2.0,1.0,227.5,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2019,Kokrajhar,597.0,2018.0,13.0,1.0,45.92307692307692,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2021,Kokrajhar,9.0,2020.0,154.0,1.0,0.05844155844155844,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2022,Kokrajhar,442.0,2021.0,9.0,1.0,49.111111111111114,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2019,Nalbari,176.0,2018.0,16.0,1.0,11.0,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2019,Sonitpur,102.0,2018.0,1.0,1.0,102.0,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2025,South Salmara,3.0,2024.0,133.0,1.0,0.022556390977443608,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2019,Tinsukia,63.0,2018.0,2.0,1.0,31.5,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2021,Tinsukia,8.0,2020.0,160.0,1.0,0.05,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2023,Tinsukia,5.0,2022.0,73.0,1.0,0.0684931506849315,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2024,Tinsukia,201.0,2023.0,5.0,1.0,40.2,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2021,West Karbi Anglong,1.0,2020.0,46.0,1.0,0.021739130434782608,consecutive_year,Large change: review original source; not a confirmed error,villages_affected,
+2024,Bajali,,2023.0,285575.0,1.0,0.04168081939945723,consecutive_year,Large change: review original source; not a confirmed error,population_affected,11903.0
+2021,Baksa,,2020.0,39498.0,1.0,0.0036457542154033117,consecutive_year,Large change: review original source; not a confirmed error,population_affected,144.0
+2022,Baksa,,2021.0,144.0,1.0,532.1180555555555,consecutive_year,Large change: review original source; not a confirmed error,population_affected,76625.0
+2021,Barpeta,,2020.0,1172433.0,1.0,0.02740028641295494,consecutive_year,Large change: review original source; not a confirmed error,population_affected,32125.0
+2022,Barpeta,,2021.0,32125.0,1.0,37.76062256809338,consecutive_year,Large change: review original source; not a confirmed error,population_affected,1213060.0
+2025,Barpeta,,2024.0,170093.0,1.0,0.0007113755416154691,consecutive_year,Large change: review original source; not a confirmed error,population_affected,121.0
+2023,Bongaigaon,,2022.0,339481.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2025,Bongaigaon,,2024.0,46837.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2020,Cachar,,2019.0,18773.0,1.0,0.04884674798913333,consecutive_year,Large change: review original source; not a confirmed error,population_affected,917.0
+2022,Cachar,,2020.0,917.0,2.0,1564.6128680479826,reporting_gap,Large change: review original source; not a confirmed error,population_affected,1434750.0
+2023,Cachar,,2022.0,1434750.0,1.0,0.00039379682871580417,consecutive_year,Large change: review original source; not a confirmed error,population_affected,565.0
+2024,Cachar,,2023.0,565.0,1.0,427.56814159292037,consecutive_year,Large change: review original source; not a confirmed error,population_affected,241576.0
+2020,Charaideo,,2019.0,7694.0,1.0,0.08214192877566935,consecutive_year,Large change: review original source; not a confirmed error,population_affected,632.0
+2023,Charaideo,,2022.0,8806.0,1.0,0.08426073131955485,consecutive_year,Large change: review original source; not a confirmed error,population_affected,742.0
+2024,Charaideo,,2023.0,742.0,1.0,93.51752021563343,consecutive_year,Large change: review original source; not a confirmed error,population_affected,69390.0
+2025,Charaideo,,2024.0,69390.0,1.0,0.022654561175961953,consecutive_year,Large change: review original source; not a confirmed error,population_affected,1572.0
+2025,Darrang,,2024.0,267332.0,1.0,0.002394026902877321,consecutive_year,Large change: review original source; not a confirmed error,population_affected,640.0
+2021,Dhubri,,2020.0,892909.0,1.0,0.003966809607697985,consecutive_year,Large change: review original source; not a confirmed error,population_affected,3542.0
+2022,Dhubri,,2021.0,3542.0,1.0,171.0347261434218,consecutive_year,Large change: review original source; not a confirmed error,population_affected,605805.0
+2023,Dhubri,,2022.0,605805.0,1.0,0.008187453058327349,consecutive_year,Large change: review original source; not a confirmed error,population_affected,4960.0
+2024,Dhubri,,2023.0,4960.0,1.0,192.24435483870968,consecutive_year,Large change: review original source; not a confirmed error,population_affected,953532.0
+2025,Dima-Hasao,,2024.0,887.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2021,Goalpara,,2020.0,470498.0,1.0,0.0008756679093216124,consecutive_year,Large change: review original source; not a confirmed error,population_affected,412.0
+2022,Goalpara,,2021.0,412.0,1.0,690.2135922330098,consecutive_year,Large change: review original source; not a confirmed error,population_affected,284368.0
+2023,Goalpara,,2022.0,284368.0,1.0,0.03235244471951837,consecutive_year,Large change: review original source; not a confirmed error,population_affected,9200.0
+2024,Goalpara,,2023.0,9200.0,1.0,11.843043478260869,consecutive_year,Large change: review original source; not a confirmed error,population_affected,108956.0
+2025,Goalpara,,2024.0,108956.0,1.0,0.011701971438011674,consecutive_year,Large change: review original source; not a confirmed error,population_affected,1275.0
+2020,Hojai,,2019.0,9401.0,1.0,10.046271673226252,consecutive_year,Large change: review original source; not a confirmed error,population_affected,94445.0
+2021,Hojai,,2020.0,94445.0,1.0,0.03742919159299063,consecutive_year,Large change: review original source; not a confirmed error,population_affected,3535.0
+2022,Hojai,,2021.0,3535.0,1.0,43.7001414427157,consecutive_year,Large change: review original source; not a confirmed error,population_affected,154480.0
+2023,Hojai,,2022.0,154480.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2022,Jorhat,,2021.0,18348.0,1.0,0.023599302376280794,consecutive_year,Large change: review original source; not a confirmed error,population_affected,433.0
+2023,Jorhat,,2022.0,433.0,1.0,19.74364896073903,consecutive_year,Large change: review original source; not a confirmed error,population_affected,8549.0
+2025,Jorhat,,2024.0,48159.0,1.0,0.06526298303536203,consecutive_year,Large change: review original source; not a confirmed error,population_affected,3143.0
+2021,Kamrup,,2020.0,202343.0,1.0,0.019852428796647278,consecutive_year,Large change: review original source; not a confirmed error,population_affected,4017.0
+2022,Kamrup,,2021.0,4017.0,1.0,223.33059497137168,consecutive_year,Large change: review original source; not a confirmed error,population_affected,897119.0
+2023,Kamrup,,2022.0,897119.0,1.0,0.0002630643203410027,consecutive_year,Large change: review original source; not a confirmed error,population_affected,236.0
+2024,Kamrup,,2023.0,236.0,1.0,81.48305084745763,consecutive_year,Large change: review original source; not a confirmed error,population_affected,19230.0
+2025,Kamrup,,2024.0,19230.0,1.0,0.016640665626625067,consecutive_year,Large change: review original source; not a confirmed error,population_affected,320.0
+2023,Kamrup (M),,2022.0,47532.0,1.0,0.06561895144323823,consecutive_year,Large change: review original source; not a confirmed error,population_affected,3119.0
+2024,Kamrup (M),,2023.0,3119.0,1.0,18.890670086566207,consecutive_year,Large change: review original source; not a confirmed error,population_affected,58920.0
+2025,Kamrup (M),,2024.0,58920.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2022,Karbi Anglong,,2020.0,2134.0,2.0,0.0,reporting_gap,Large change: review original source; not a confirmed error,population_affected,0.0
+2022,Karimganj,,2015.0,18800.0,7.0,16.413882978723404,reporting_gap,Large change: review original source; not a confirmed error,population_affected,308581.0
+2023,Karimganj,,2022.0,308581.0,1.0,0.000693497007268756,consecutive_year,Large change: review original source; not a confirmed error,population_affected,214.0
+2024,Karimganj,,2023.0,214.0,1.0,1225.8411214953271,consecutive_year,Large change: review original source; not a confirmed error,population_affected,262330.0
+2023,Kokrajhar,,2022.0,97442.0,1.0,0.08978674493544878,consecutive_year,Large change: review original source; not a confirmed error,population_affected,8749.0
+2025,Kokrajhar,,2024.0,32629.0,1.0,0.06763921664776733,consecutive_year,Large change: review original source; not a confirmed error,population_affected,2207.0
+2025,Majuli,,2024.0,95086.0,1.0,0.0,consecutive_year,Large change: review original source; not a confirmed error,population_affected,0.0
+2025,Morigaon,,2024.0,156708.0,1.0,0.019214079689613806,consecutive_year,Large change: review original source; not a confirmed error,population_affected,3011.0
+2023,Nagaon,,2022.0,567942.0,1.0,0.019267812558324618,consecutive_year,Large change: review original source; not a confirmed error,population_affected,10943.0
+2024,Nagaon,,2023.0,10943.0,1.0,40.927076670017364,consecutive_year,Large change: review original source; not a confirmed error,population_affected,447865.0
+2025,Sivasagar,,2024.0,152857.0,1.0,0.08292718030577599,consecutive_year,Large change: review original source; not a confirmed error,population_affected,12676.0
+2024,Tinsukia,,2023.0,3273.0,1.0,23.02322028719829,consecutive_year,Large change: review original source; not a confirmed error,population_affected,75355.0
+2019,Udalguri,,2015.0,635.0,4.0,10.89763779527559,reporting_gap,Large change: review original source; not a confirmed error,population_affected,6920.0
+2022,Udalguri,,2020.0,7912.0,2.0,10.126516683518705,reporting_gap,Large change: review original source; not a confirmed error,population_affected,80121.0
+2023,Udalguri,,2022.0,80121.0,1.0,0.016612373784650716,consecutive_year,Large change: review original source; not a confirmed error,population_affected,1331.0
+2021,West Karbi Anglong,,2020.0,12649.0,1.0,0.010751838089967587,consecutive_year,Large change: review original source; not a confirmed error,population_affected,136.0

@@ -1,0 +1,12 @@
+year,district,villages_affected_source,population_affected_source,source_page,review_status,source_type,review_date,review_note,villages_affected_current,population_affected_current,_merge,villages_affected_status,population_affected_status
+2020,Kamrup,296,202343,19,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,296.0,202343.0,both,MATCH,MATCH
+2020,Kamrup (M),48,123868,19,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,48.0,123868.0,both,MATCH,MATCH
+2020,Nagaon,243,298794,19,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,243.0,298794.0,both,MATCH,MATCH
+2020,Hojai,102,94445,19,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,102.0,94445.0,both,MATCH,MATCH
+2020,Goalpara,290,470498,19,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,290.0,470498.0,both,MATCH,MATCH
+2020,Darrang,214,204072,19,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,214.0,204072.0,both,MATCH,MATCH
+2021,Goalpara,154,412,18,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,154.0,,both,MATCH,CURRENT VALUE MISSING
+2021,Barpeta,214,32125,18,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,214.0,,both,MATCH,CURRENT VALUE MISSING
+2021,Kamrup,164,4017,18,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,164.0,4017.0,both,MATCH,MATCH
+2021,Kamrup Metropolitan,16,15692,18,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,16.0,15692.0,both,MATCH,MATCH
+2021,Morigaon,288,59393,18,visually_checked,original_memorandum_page_image,2026-10-30,User visually read the original page; not independently verified,288.0,59393.0,both,MATCH,MATCH

@@ -1,0 +1,4 @@
+year,event_name,start_date,end_date,districts_affected,villages_affected,population_affected,deaths,source_file,source_page,data_level
+2022,First wave,2022-04-06,2022-06-12,33,4273,1039412,33,assam_flood_memorandum_2022.pdf,10,event_summary
+2022,Second wave,2022-06-13,2022-09-16,34,9329,8770186,148,assam_flood_memorandum_2022.pdf,10,event_summary
+2022,Third wave,2022-10-07,2022-10-28,15,514,84713,0,assam_flood_memorandum_2022.pdf,10,event_summary

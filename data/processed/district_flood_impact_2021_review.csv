@@ -1,0 +1,29 @@
+year,district,revenue_circles_affected,villages_affected,population_affected,review_note,source_file,source_page,data_status
+2021,Dhemaji,4,143,59066.0,review population OCR,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Lakhimpur,7,237,140985.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,Biswanath,4,101,27540.0,review population OCR,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Sonitpur,5,56,76144.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,Darrang,4,130,109651.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,Baksa,1,2,144.0,review population OCR,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Nalbari,2,64,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Barpeta,5,214,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Chirang,3,63,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Bongaigaon,3,229,64226.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,Dhubri,2,35,3542.0,review row alignment,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,South Salmara-Mankachar,2,41,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Goalpara,4,154,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Kokrajhar,3,9,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Kamrup,8,164,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Kamrup Metropolitan,4,16,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Morigaon,4,288,59393.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,Nagaon,4,41,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Hojai,2,9,3535.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,West Karbi Anglong,1,1,136.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,Golaghat,4,95,96346.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,Jorhat,4,57,18348.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,Majuli,2,94,65503.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,Charaideo,3,42,4986.0,,assam_flood_memorandum_2021.pdf,18,ocr_extracted_unverified
+2021,Sivasagar,5,75,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Dibrugarh,2,28,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Tinsukia,2,8,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review
+2021,Cachar,2,46,,population OCR unreadable,assam_flood_memorandum_2021.pdf,18,needs_review

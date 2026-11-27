@@ -1,0 +1,7 @@
+source_name,proposed_name,decision,confidence,reason
+Karimganj,Sribhumi,Proposed rename mapping,High,Official Assam government renaming notification; preserve historical source name.
+Kamrup (M),Kamrup Metropolitan,Needs source confirmation,Medium,Likely abbreviation; confirm the original report's district definition.
+South Salmara,South Salmara-Mankachar,Needs source confirmation,Medium,Possible shortened district name; verify the reporting period and boundary.
+Karbi Anglong East,,Keep separate pending verification,Low,Do not assume equivalence with Karbi Anglong or another district.
+Karbi Anglong West,,Keep separate pending verification,Low,Do not combine records without checking source boundaries.
+West Karbi Anglong,,Keep separate pending verification,Low,Official district listing distinguishes West Karbi Anglong from Karbi Anglong.

@@ -1,0 +1,107 @@
+year,district,metric,value,data_status,review_required
+2022,Karbi Anglong,population_affected,0.0,Status not specified,True
+2023,Bongaigaon,population_affected,0.0,Status not specified,True
+2023,Hojai,population_affected,0.0,Status not specified,True
+2025,Bongaigaon,population_affected,0.0,Status not specified,True
+2025,Dima-Hasao,population_affected,0.0,Status not specified,True
+2025,Kamrup (M),population_affected,0.0,Status not specified,True
+2025,Majuli,population_affected,0.0,Status not specified,True
+2020,Cachar,flood_deaths,0.0,OCR column alignment uncertain,True
+2020,Hailakandi,flood_deaths,0.0,Status not specified,True
+2020,Karimganj,flood_deaths,0.0,Status not specified,True
+2021,Kamrup Metropolitan,flood_deaths,0.0,transcribed_from_official_table,True
+2024,Kamrup (M),flood_deaths,0.0,Status not specified,True
+2025,Dima-Hasao,flood_deaths,0.0,Status not specified,True
+2021,Karimganj,flood_deaths,0.0,transcribed_from_official_table,True
+2024,Bajali,urban_flood_deaths,0.0,Status not specified,True
+2024,Barpeta,urban_flood_deaths,0.0,Status not specified,True
+2024,Biswanath,urban_flood_deaths,0.0,Status not specified,True
+2024,Cachar,urban_flood_deaths,0.0,Status not specified,True
+2024,Charaideo,urban_flood_deaths,0.0,Status not specified,True
+2024,Darrang,urban_flood_deaths,0.0,Status not specified,True
+2024,Dhemaji,urban_flood_deaths,0.0,Status not specified,True
+2024,Dhubri,urban_flood_deaths,0.0,Status not specified,True
+2024,Dibrugarh,urban_flood_deaths,0.0,Status not specified,True
+2024,Goalpara,urban_flood_deaths,0.0,Status not specified,True
+2024,Golaghat,urban_flood_deaths,0.0,Status not specified,True
+2024,Hailakandi,urban_flood_deaths,0.0,Status not specified,True
+2024,Jorhat,urban_flood_deaths,0.0,Status not specified,True
+2024,Karbi Anglong West,urban_flood_deaths,0.0,Status not specified,True
+2024,Karimganj,urban_flood_deaths,0.0,Status not specified,True
+2024,Morigaon,urban_flood_deaths,0.0,Status not specified,True
+2024,Nagaon,urban_flood_deaths,0.0,Status not specified,True
+2024,Nalbari,urban_flood_deaths,0.0,Status not specified,True
+2024,Sivasagar,urban_flood_deaths,0.0,Status not specified,True
+2024,Sonitpur,urban_flood_deaths,0.0,Status not specified,True
+2024,South Salmara,urban_flood_deaths,0.0,Status not specified,True
+2024,Tinsukia,urban_flood_deaths,0.0,Status not specified,True
+2024,Udalguri,urban_flood_deaths,0.0,Status not specified,True
+2025,Cachar,urban_flood_deaths,0.0,Status not specified,True
+2025,Dima-Hasao,urban_flood_deaths,0.0,Status not specified,True
+2025,Golaghat,urban_flood_deaths,0.0,Status not specified,True
+2025,Hailakandi,urban_flood_deaths,0.0,Status not specified,True
+2025,Hojai,urban_flood_deaths,0.0,Status not specified,True
+2025,Kamrup,urban_flood_deaths,0.0,Status not specified,True
+2025,Lakhimpur,urban_flood_deaths,0.0,Status not specified,True
+2025,Morigaon,urban_flood_deaths,0.0,Status not specified,True
+2025,Nagaon,urban_flood_deaths,0.0,Status not specified,True
+2025,Sonitpur,urban_flood_deaths,0.0,Status not specified,True
+2025,Sribhumi,urban_flood_deaths,0.0,Status not specified,True
+2025,Tinsukia,urban_flood_deaths,0.0,Status not specified,True
+2020,Baksa,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Barpeta,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Biswanath,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Bongaigaon,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Darrang,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Dhemaji,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Dhubri,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Dibrugarh,landslide_deaths,0.0,Verified against page 20 OCR,True
+2020,Golaghat,landslide_deaths,0.0,OCR transcription; review required,True
+2020,Hojai,landslide_deaths,0.0,OCR transcription; review required,True
+2020,Kamrup,landslide_deaths,0.0,OCR transcription; review required,True
+2020,Kokrajhar,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Lakhimpur,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Nagaon,landslide_deaths,0.0,OCR transcription; review required,True
+2020,Nalbari,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Sivasagar,landslide_deaths,0.0,OCR extracted; review required,True
+2020,Sonitpur,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,South Salmara,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,Tinsukia,landslide_deaths,0.0,OCR extracted; review required,True
+2020,Udalguri,landslide_deaths,0.0,Partial OCR transcription; review required,True
+2020,West Karbi Anglong,landslide_deaths,0.0,OCR transcription; review required,True
+2021,Barpeta,landslide_deaths,0.0,transcribed_from_official_table,True
+2021,Goalpara,landslide_deaths,0.0,transcribed_from_official_table,True
+2021,Kamrup,landslide_deaths,0.0,transcribed_from_official_table,True
+2021,Morigaon,landslide_deaths,0.0,transcribed_from_official_table,True
+2024,Bajali,landslide_deaths,0.0,Status not specified,True
+2024,Barpeta,landslide_deaths,0.0,Status not specified,True
+2024,Biswanath,landslide_deaths,0.0,Status not specified,True
+2024,Charaideo,landslide_deaths,0.0,Status not specified,True
+2024,Darrang,landslide_deaths,0.0,Status not specified,True
+2024,Dhemaji,landslide_deaths,0.0,Status not specified,True
+2024,Dhubri,landslide_deaths,0.0,Status not specified,True
+2024,Dibrugarh,landslide_deaths,0.0,Status not specified,True
+2024,Goalpara,landslide_deaths,0.0,Status not specified,True
+2024,Golaghat,landslide_deaths,0.0,Status not specified,True
+2024,Hailakandi,landslide_deaths,0.0,Status not specified,True
+2024,Jorhat,landslide_deaths,0.0,Status not specified,True
+2024,Karbi Anglong West,landslide_deaths,0.0,Status not specified,True
+2024,Morigaon,landslide_deaths,0.0,Status not specified,True
+2024,Nagaon,landslide_deaths,0.0,Status not specified,True
+2024,Nalbari,landslide_deaths,0.0,Status not specified,True
+2024,Sivasagar,landslide_deaths,0.0,Status not specified,True
+2024,Sonitpur,landslide_deaths,0.0,Status not specified,True
+2024,South Salmara,landslide_deaths,0.0,Status not specified,True
+2024,Tinsukia,landslide_deaths,0.0,Status not specified,True
+2024,Udalguri,landslide_deaths,0.0,Status not specified,True
+2025,Cachar,landslide_deaths,0.0,Status not specified,True
+2025,Golaghat,landslide_deaths,0.0,Status not specified,True
+2025,Hailakandi,landslide_deaths,0.0,Status not specified,True
+2025,Hojai,landslide_deaths,0.0,Status not specified,True
+2025,Kamrup,landslide_deaths,0.0,Status not specified,True
+2025,Lakhimpur,landslide_deaths,0.0,Status not specified,True
+2025,Morigaon,landslide_deaths,0.0,Status not specified,True
+2025,Nagaon,landslide_deaths,0.0,Status not specified,True
+2025,Sonitpur,landslide_deaths,0.0,Status not specified,True
+2025,Sribhumi,landslide_deaths,0.0,Status not specified,True
+2025,Tinsukia,landslide_deaths,0.0,Status not specified,True
